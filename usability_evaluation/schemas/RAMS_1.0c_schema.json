@@ -1,0 +1,1807 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "life.die.n/a": {
+      "description": "",
+      "roles": [
+        "evt089arg01victim",
+        "evt089arg02place"
+      ],
+      "core_roles": [
+        "evt089arg01victim"
+      ]
+    },
+    "conflict.attack.selfdirectedbattle": {
+      "description": "",
+      "roles": [
+        "evt011arg01attacker",
+        "evt011arg02target",
+        "evt011arg03instrument",
+        "evt011arg04place"
+      ],
+      "core_roles": [
+        "evt011arg01attacker",
+        "evt011arg02target",
+        "evt011arg04place"
+      ]
+    },
+    "conflict.yield.n/a": {
+      "description": "",
+      "roles": [
+        "evt018arg01yielder",
+        "evt018arg02recipient",
+        "evt018arg03place"
+      ],
+      "core_roles": [
+        "evt018arg01yielder"
+      ]
+    },
+    "transaction.transferownership.n/a": {
+      "description": "",
+      "roles": [
+        "evt139arg01giver",
+        "evt139arg02recipient",
+        "evt139arg03beneficiary",
+        "evt139arg04artifact",
+        "evt139arg05place"
+      ],
+      "core_roles": [
+        "evt139arg01giver",
+        "evt139arg02recipient",
+        "evt139arg04artifact"
+      ]
+    },
+    "government.agreements.acceptagreementcontractceasefire": {
+      "description": "",
+      "roles": [
+        "evt061arg01participant",
+        "evt061arg02participant",
+        "evt061arg03place"
+      ],
+      "core_roles": [
+        "evt061arg01participant",
+        "evt061arg02participant"
+      ]
+    },
+    "justice.judicialconsequences.n/a": {
+      "description": "",
+      "roles": [
+        "evt085arg01judgecourt",
+        "evt085arg02defendant",
+        "evt085arg03crime",
+        "evt085arg04place"
+      ],
+      "core_roles": [
+        "evt085arg02defendant",
+        "evt085arg03crime"
+      ]
+    },
+    "movement.transportperson.selfmotion": {
+      "description": "",
+      "roles": [
+        "evt121arg01transporter",
+        "evt121arg03origin",
+        "evt121arg04destination"
+      ],
+      "core_roles": [
+        "evt121arg01transporter",
+        "evt121arg04destination"
+      ]
+    },
+    "transaction.transferownership.purchase": {
+      "description": "",
+      "roles": [
+        "evt143arg01giver",
+        "evt143arg02recipient",
+        "evt143arg03beneficiary",
+        "evt143arg04artifact",
+        "evt143arg05place"
+      ],
+      "core_roles": [
+        "evt143arg01giver",
+        "evt143arg02recipient",
+        "evt143arg03beneficiary",
+        "evt143arg04artifact"
+      ]
+    },
+    "life.die.deathcausedbyviolentevents": {
+      "description": "",
+      "roles": [
+        "evt090arg01killer",
+        "evt090arg02victim",
+        "evt090arg03instrument",
+        "evt090arg04place"
+      ],
+      "core_roles": [
+        "evt090arg01killer",
+        "evt090arg02victim"
+      ]
+    },
+    "movement.transportartifact.bringcarryunload": {
+      "description": "",
+      "roles": [
+        "evt101arg01transporter",
+        "evt101arg02artifact",
+        "evt101arg03vehicle",
+        "evt101arg04origin",
+        "evt101arg05destination"
+      ],
+      "core_roles": [
+        "evt101arg01transporter",
+        "evt101arg02artifact",
+        "evt101arg05destination"
+      ]
+    },
+    "personnel.endposition.n/a": {
+      "description": "",
+      "roles": [
+        "evt125arg01employee",
+        "evt125arg02placeofemployment",
+        "evt125arg03place"
+      ],
+      "core_roles": [
+        "evt125arg01employee",
+        "evt125arg02placeofemployment"
+      ]
+    },
+    "life.injure.injurycausedbyviolentevents": {
+      "description": "",
+      "roles": [
+        "evt095arg01injurer",
+        "evt095arg02victim",
+        "evt095arg03instrument",
+        "evt095arg04place"
+      ],
+      "core_roles": [
+        "evt095arg01injurer",
+        "evt095arg02victim",
+        "evt095arg04place"
+      ]
+    },
+    "contact.prevarication.broadcast": {
+      "description": "",
+      "roles": [
+        "evt043arg01communicator",
+        "evt043arg02recipient",
+        "evt043arg03place"
+      ],
+      "core_roles": [
+        "evt043arg01communicator",
+        "evt043arg02recipient"
+      ]
+    },
+    "movement.transportperson.preventexit": {
+      "description": "",
+      "roles": [
+        "evt120arg01preventer",
+        "evt120arg02transporter",
+        "evt120arg03passenger",
+        "evt120arg04origin",
+        "evt120arg05destination"
+      ],
+      "core_roles": [
+        "evt120arg01preventer",
+        "evt120arg03passenger"
+      ]
+    },
+    "contact.negotiate.n/a": {
+      "description": "",
+      "roles": [
+        "evt039arg01participant",
+        "evt039arg02participant",
+        "evt039arg03place"
+      ],
+      "core_roles": [
+        "evt039arg01participant",
+        "evt039arg02participant"
+      ]
+    },
+    "government.agreements.n/a": {
+      "description": "",
+      "roles": [
+        "evt060arg01participant",
+        "evt060arg02participant",
+        "evt060arg03place"
+      ],
+      "core_roles": [
+        "evt060arg01participant",
+        "evt060arg02participant"
+      ]
+    },
+    "disaster.accidentcrash.accidentcrash": {
+      "description": "",
+      "roles": [
+        "evt057arg01driverpassenger",
+        "evt057arg02vehicle",
+        "evt057arg03crashobject",
+        "evt057arg04place"
+      ],
+      "core_roles": [
+        "evt057arg02vehicle",
+        "evt057arg04place"
+      ]
+    },
+    "contact.mediastatement.broadcast": {
+      "description": "",
+      "roles": [
+        "evt038arg01communicator",
+        "evt038arg02recipient",
+        "evt038arg03place"
+      ],
+      "core_roles": [
+        "evt038arg01communicator"
+      ]
+    },
+    "contact.discussion.meet": {
+      "description": "",
+      "roles": [
+        "evt034arg01participant",
+        "evt034arg02participant",
+        "evt034arg03place"
+      ],
+      "core_roles": [
+        "evt034arg01participant",
+        "evt034arg02participant"
+      ]
+    },
+    "transaction.transfermoney.n/a": {
+      "description": "",
+      "roles": [
+        "evt133arg01giver",
+        "evt133arg02recipient",
+        "evt133arg03beneficiary",
+        "evt133arg04money",
+        "evt133arg05place"
+      ],
+      "core_roles": [
+        "evt133arg01giver",
+        "evt133arg02recipient"
+      ]
+    },
+    "contact.threatencoerce.broadcast": {
+      "description": "",
+      "roles": [
+        "evt053arg01communicator",
+        "evt053arg02recipient",
+        "evt053arg03place"
+      ],
+      "core_roles": [
+        "evt053arg01communicator",
+        "evt053arg02recipient"
+      ]
+    },
+    "conflict.attack.bombing": {
+      "description": "",
+      "roles": [
+        "evt007arg01attacker",
+        "evt007arg02target",
+        "evt007arg03instrument",
+        "evt007arg04place"
+      ],
+      "core_roles": [
+        "evt007arg01attacker",
+        "evt007arg02target",
+        "evt007arg03instrument",
+        "evt007arg04place"
+      ]
+    },
+    "contact.prevarication.correspondence": {
+      "description": "",
+      "roles": [
+        "evt044arg01communicator",
+        "evt044arg02recipient",
+        "evt044arg03place"
+      ],
+      "core_roles": [
+        "evt044arg01communicator"
+      ]
+    },
+    "life.injure.illnessdegradationphysical": {
+      "description": "",
+      "roles": [
+        "evt094arg01victim"
+      ],
+      "core_roles": [
+        "evt094arg01victim"
+      ]
+    },
+    "transaction.transfermoney.payforservice": {
+      "description": "",
+      "roles": [
+        "evt137arg01giver",
+        "evt137arg02recipient",
+        "evt137arg03beneficiary",
+        "evt137arg04money",
+        "evt137arg05place"
+      ],
+      "core_roles": [
+        "evt137arg01giver",
+        "evt137arg02recipient",
+        "evt137arg03beneficiary"
+      ]
+    },
+    "contact.collaborate.correspondence": {
+      "description": "",
+      "roles": [
+        "evt022arg01participant",
+        "evt022arg02participant",
+        "evt022arg03place"
+      ],
+      "core_roles": [
+        "evt022arg01participant",
+        "evt022arg02participant"
+      ]
+    },
+    "conflict.attack.n/a": {
+      "description": "",
+      "roles": [
+        "evt004arg01attacker",
+        "evt004arg02target",
+        "evt004arg03instrument",
+        "evt004arg04place"
+      ],
+      "core_roles": [
+        "evt004arg01attacker",
+        "evt004arg02target"
+      ]
+    },
+    "life.die.nonviolentdeath": {
+      "description": "",
+      "roles": [
+        "evt091arg01victim",
+        "evt091arg02place"
+      ],
+      "core_roles": [
+        "evt091arg01victim"
+      ]
+    },
+    "justice.initiatejudicialprocess.n/a": {
+      "description": "",
+      "roles": [
+        "evt080arg01prosecutor",
+        "evt080arg02defendant",
+        "evt080arg03judgecourt",
+        "evt080arg04crime",
+        "evt080arg05place"
+      ],
+      "core_roles": [
+        "evt080arg01prosecutor",
+        "evt080arg02defendant",
+        "evt080arg04crime"
+      ]
+    },
+    "transaction.transfermoney.giftgrantprovideaid": {
+      "description": "",
+      "roles": [
+        "evt136arg01giver",
+        "evt136arg02recipient",
+        "evt136arg03beneficiary",
+        "evt136arg04money",
+        "evt136arg05place"
+      ],
+      "core_roles": [
+        "evt136arg01giver",
+        "evt136arg02recipient",
+        "evt136arg03beneficiary"
+      ]
+    },
+    "contact.requestadvise.broadcast": {
+      "description": "",
+      "roles": [
+        "evt049arg01communicator",
+        "evt049arg02recipient",
+        "evt049arg03place"
+      ],
+      "core_roles": [
+        "evt049arg01communicator",
+        "evt049arg02recipient"
+      ]
+    },
+    "transaction.transaction.n/a": {
+      "description": "",
+      "roles": [
+        "evt130arg01participant",
+        "evt130arg02participant",
+        "evt130arg03beneficiary",
+        "evt130arg04place"
+      ],
+      "core_roles": [
+        "evt130arg01participant",
+        "evt130arg02participant"
+      ]
+    },
+    "justice.judicialconsequences.convict": {
+      "description": "",
+      "roles": [
+        "evt086arg01judgecourt",
+        "evt086arg02defendant",
+        "evt086arg03crime",
+        "evt086arg04place"
+      ],
+      "core_roles": [
+        "evt086arg02defendant",
+        "evt086arg03crime",
+        "evt086arg04place"
+      ]
+    },
+    "transaction.transaction.embargosanction": {
+      "description": "",
+      "roles": [
+        "evt131arg01preventer",
+        "evt131arg02giver",
+        "evt131arg03recipient",
+        "evt131arg04artifactmoney",
+        "evt131arg05place"
+      ],
+      "core_roles": [
+        "evt131arg01preventer",
+        "evt131arg02giver",
+        "evt131arg03recipient"
+      ]
+    },
+    "inspection.sensoryobserve.physicalinvestigateinspect": {
+      "description": "",
+      "roles": [
+        "evt077arg01inspector",
+        "evt077arg02inspectedentity",
+        "evt077arg03place"
+      ],
+      "core_roles": [
+        "evt077arg01inspector",
+        "evt077arg02inspectedentity",
+        "evt077arg03place"
+      ]
+    },
+    "life.injure.n/a": {
+      "description": "",
+      "roles": [
+        "evt092arg01victim",
+        "evt092arg02injurer",
+        "evt092arg03place"
+      ],
+      "core_roles": [
+        "evt092arg01victim",
+        "evt092arg02injurer"
+      ]
+    },
+    "contact.commandorder.meet": {
+      "description": "",
+      "roles": [
+        "evt027arg01communicator",
+        "evt027arg02recipient",
+        "evt027arg03place"
+      ],
+      "core_roles": [
+        "evt027arg01communicator",
+        "evt027arg02recipient"
+      ]
+    },
+    "personnel.startposition.hiring": {
+      "description": "",
+      "roles": [
+        "evt129arg01employee",
+        "evt129arg02placeofemployment",
+        "evt129arg03place"
+      ],
+      "core_roles": [
+        "evt129arg01employee",
+        "evt129arg02placeofemployment"
+      ]
+    },
+    "government.vote.n/a": {
+      "description": "",
+      "roles": [
+        "evt071arg01voter",
+        "evt071arg02candidate",
+        "evt071arg03ballot",
+        "evt071arg04result",
+        "evt071arg05place"
+      ],
+      "core_roles": [
+        "evt071arg02candidate"
+      ]
+    },
+    "justice.initiatejudicialprocess.trialhearing": {
+      "description": "",
+      "roles": [
+        "evt082arg01prosecutor",
+        "evt082arg02defendant",
+        "evt082arg03judgecourt",
+        "evt082arg04crime",
+        "evt082arg05place"
+      ],
+      "core_roles": [
+        "evt082arg02defendant"
+      ]
+    },
+    "movement.transportartifact.n/a": {
+      "description": "",
+      "roles": [
+        "evt100arg01transporter",
+        "evt100arg02artifact",
+        "evt100arg03vehicle",
+        "evt100arg04origin",
+        "evt100arg05destination"
+      ],
+      "core_roles": [
+        "evt100arg01transporter",
+        "evt100arg02artifact"
+      ]
+    },
+    "conflict.yield.surrender": {
+      "description": "",
+      "roles": [
+        "evt020arg01surrenderer",
+        "evt020arg02recipient",
+        "evt020arg03place"
+      ],
+      "core_roles": [
+        "evt020arg01surrenderer",
+        "evt020arg02recipient",
+        "evt020arg03place"
+      ]
+    },
+    "contact.commitmentpromiseexpressintent.meet": {
+      "description": "",
+      "roles": [
+        "evt031arg01communicator",
+        "evt031arg02recipient",
+        "evt031arg03place"
+      ],
+      "core_roles": [
+        "evt031arg01communicator"
+      ]
+    },
+    "movement.transportperson.n/a": {
+      "description": "",
+      "roles": [
+        "evt112arg01transporter",
+        "evt112arg02passenger",
+        "evt112arg03vehicle",
+        "evt112arg04origin",
+        "evt112arg05destination"
+      ],
+      "core_roles": [
+        "evt112arg02passenger"
+      ]
+    },
+    "artifactexistence.damagedestroy.destroy": {
+      "description": "",
+      "roles": [
+        "evt003arg01destroyer",
+        "evt003arg02artifact",
+        "evt003arg03instrument",
+        "evt003arg04place"
+      ],
+      "core_roles": [
+        "evt003arg01destroyer",
+        "evt003arg02artifact",
+        "evt003arg04place"
+      ]
+    },
+    "government.vote.castvote": {
+      "description": "",
+      "roles": [
+        "evt072arg01voter",
+        "evt072arg02candidate",
+        "evt072arg03ballot",
+        "evt072arg04result",
+        "evt072arg05place"
+      ],
+      "core_roles": [
+        "evt072arg01voter"
+      ]
+    },
+    "government.agreements.violateagreement": {
+      "description": "",
+      "roles": [
+        "evt063arg01violator",
+        "evt063arg02otherparticipant",
+        "evt063arg03place"
+      ],
+      "core_roles": [
+        "evt063arg01violator",
+        "evt063arg02otherparticipant"
+      ]
+    },
+    "transaction.transferownership.embargosanction": {
+      "description": "",
+      "roles": [
+        "evt141arg01preventer",
+        "evt141arg02giver",
+        "evt141arg03recipient",
+        "evt141arg04artifact",
+        "evt141arg05place"
+      ],
+      "core_roles": [
+        "evt141arg01preventer",
+        "evt141arg05place"
+      ]
+    },
+    "contact.negotiate.meet": {
+      "description": "",
+      "roles": [
+        "evt041arg01participant",
+        "evt041arg02participant",
+        "evt041arg03place"
+      ],
+      "core_roles": [
+        "evt041arg01participant",
+        "evt041arg02participant"
+      ]
+    },
+    "contact.commitmentpromiseexpressintent.correspondence": {
+      "description": "",
+      "roles": [
+        "evt030arg01communicator",
+        "evt030arg02recipient",
+        "evt030arg03place"
+      ],
+      "core_roles": [
+        "evt030arg01communicator"
+      ]
+    },
+    "movement.transportperson.evacuationrescue": {
+      "description": "",
+      "roles": [
+        "evt115arg01transporter",
+        "evt115arg02passenger",
+        "evt115arg03vehicle",
+        "evt115arg04origin",
+        "evt115arg05destination"
+      ],
+      "core_roles": [
+        "evt115arg01transporter",
+        "evt115arg02passenger",
+        "evt115arg04origin"
+      ]
+    },
+    "personnel.endposition.quitretire": {
+      "description": "",
+      "roles": [
+        "evt127arg01employee",
+        "evt127arg02placeofemployment",
+        "evt127arg03place"
+      ],
+      "core_roles": [
+        "evt127arg01employee",
+        "evt127arg02placeofemployment"
+      ]
+    },
+    "contact.threatencoerce.n/a": {
+      "description": "",
+      "roles": [
+        "evt052arg01communicator",
+        "evt052arg02recipient",
+        "evt052arg03place"
+      ],
+      "core_roles": [
+        "evt052arg01communicator",
+        "evt052arg02recipient"
+      ]
+    },
+    "contact.commandorder.broadcast": {
+      "description": "",
+      "roles": [
+        "evt025arg01communicator",
+        "evt025arg02recipient",
+        "evt025arg03place"
+      ],
+      "core_roles": [
+        "evt025arg01communicator",
+        "evt025arg02recipient"
+      ]
+    },
+    "manufacture.artifact.build": {
+      "description": "",
+      "roles": [
+        "evt097arg01manufacturer",
+        "evt097arg02artifact",
+        "evt097arg03instrument",
+        "evt097arg04place"
+      ],
+      "core_roles": [
+        "evt097arg01manufacturer",
+        "evt097arg02artifact",
+        "evt097arg04place"
+      ]
+    },
+    "contact.requestadvise.correspondence": {
+      "description": "",
+      "roles": [
+        "evt050arg01communicator",
+        "evt050arg02recipient",
+        "evt050arg03place"
+      ],
+      "core_roles": [
+        "evt050arg01communicator",
+        "evt050arg02recipient"
+      ]
+    },
+    "conflict.attack.airstrikemissilestrike": {
+      "description": "",
+      "roles": [
+        "evt005arg01attacker",
+        "evt005arg02target",
+        "evt005arg03instrument",
+        "evt005arg04place"
+      ],
+      "core_roles": [
+        "evt005arg01attacker",
+        "evt005arg02target",
+        "evt005arg03instrument",
+        "evt005arg04place"
+      ]
+    },
+    "movement.transportartifact.grantentry": {
+      "description": "",
+      "roles": [
+        "evt104arg01transporter",
+        "evt104arg02artifact",
+        "evt104arg03origin",
+        "evt104arg04destination"
+      ],
+      "core_roles": [
+        "evt104arg01transporter",
+        "evt104arg02artifact",
+        "evt104arg04destination"
+      ]
+    },
+    "contact.threatencoerce.correspondence": {
+      "description": "",
+      "roles": [
+        "evt054arg01communicator",
+        "evt054arg02recipient",
+        "evt054arg03place"
+      ],
+      "core_roles": [
+        "evt054arg01communicator",
+        "evt054arg02recipient"
+      ]
+    },
+    "life.injure.illnessdegradationhungerthirst": {
+      "description": "",
+      "roles": [
+        "evt093arg01victim",
+        "evt093arg02place"
+      ],
+      "core_roles": [
+        "evt093arg01victim",
+        "evt093arg02place"
+      ]
+    },
+    "conflict.attack.firearmattack": {
+      "description": "",
+      "roles": [
+        "evt008arg01attacker",
+        "evt008arg02target",
+        "evt008arg03instrument",
+        "evt008arg04place"
+      ],
+      "core_roles": [
+        "evt008arg02target",
+        "evt008arg04place"
+      ]
+    },
+    "contact.discussion.n/a": {
+      "description": "",
+      "roles": [
+        "evt032arg01participant",
+        "evt032arg02participant",
+        "evt032arg03place"
+      ],
+      "core_roles": [
+        "evt032arg01participant",
+        "evt032arg02participant"
+      ]
+    },
+    "contact.discussion.correspondence": {
+      "description": "",
+      "roles": [
+        "evt033arg01participant",
+        "evt033arg02participant",
+        "evt033arg03place"
+      ],
+      "core_roles": [
+        "evt033arg01participant",
+        "evt033arg02participant"
+      ]
+    },
+    "transaction.transaction.giftgrantprovideaid": {
+      "description": "",
+      "roles": [
+        "evt132arg01giver",
+        "evt132arg02recipient",
+        "evt132arg03beneficiary",
+        "evt132arg04place"
+      ],
+      "core_roles": [
+        "evt132arg01giver",
+        "evt132arg02recipient",
+        "evt132arg03beneficiary"
+      ]
+    },
+    "contact.prevarication.meet": {
+      "description": "",
+      "roles": [
+        "evt045arg01communicator",
+        "evt045arg02recipient",
+        "evt045arg03place"
+      ],
+      "core_roles": [
+        "evt045arg01communicator",
+        "evt045arg02recipient"
+      ]
+    },
+    "movement.transportartifact.preventexit": {
+      "description": "",
+      "roles": [
+        "evt108arg01preventer",
+        "evt108arg02transporter",
+        "evt108arg03artifact",
+        "evt108arg04origin",
+        "evt108arg05destination"
+      ],
+      "core_roles": [
+        "evt108arg01preventer"
+      ]
+    },
+    "contact.mediastatement.n/a": {
+      "description": "",
+      "roles": [
+        "evt037arg01communicator",
+        "evt037arg02recipient",
+        "evt037arg03place"
+      ],
+      "core_roles": [
+        "evt037arg01communicator",
+        "evt037arg02recipient"
+      ]
+    },
+    "conflict.yield.retreat": {
+      "description": "",
+      "roles": [
+        "evt019arg01retreater",
+        "evt019arg02origin",
+        "evt019arg03destination"
+      ],
+      "core_roles": [
+        "evt019arg01retreater",
+        "evt019arg02origin"
+      ]
+    },
+    "personnel.startposition.n/a": {
+      "description": "",
+      "roles": [
+        "evt128arg01employee",
+        "evt128arg02placeofemployment",
+        "evt128arg03place"
+      ],
+      "core_roles": [
+        "evt128arg01employee",
+        "evt128arg02placeofemployment"
+      ]
+    },
+    "transaction.transaction.transfercontrol": {
+      "description": "",
+      "roles": [
+        "evt144arg01giver",
+        "evt144arg02recipient",
+        "evt144arg03beneficiary",
+        "evt144arg04territoryorfacility",
+        "evt144arg05place"
+      ],
+      "core_roles": [
+        "evt144arg01giver",
+        "evt144arg02recipient",
+        "evt144arg03beneficiary",
+        "evt144arg05place"
+      ]
+    },
+    "contact.threatencoerce.meet": {
+      "description": "",
+      "roles": [
+        "evt055arg01communicator",
+        "evt055arg02recipient",
+        "evt055arg03place"
+      ],
+      "core_roles": [
+        "evt055arg01communicator",
+        "evt055arg02recipient"
+      ]
+    },
+    "justice.judicialconsequences.execute": {
+      "description": "",
+      "roles": [
+        "evt087arg01executioner",
+        "evt087arg02defendant",
+        "evt087arg03crime",
+        "evt087arg04place"
+      ],
+      "core_roles": [
+        "evt087arg01executioner",
+        "evt087arg02defendant",
+        "evt087arg04place"
+      ]
+    },
+    "personnel.endposition.firinglayoff": {
+      "description": "",
+      "roles": [
+        "evt126arg01employee",
+        "evt126arg02placeofemployment",
+        "evt126arg03place"
+      ],
+      "core_roles": [
+        "evt126arg01employee",
+        "evt126arg02placeofemployment"
+      ]
+    },
+    "inspection.sensoryobserve.n/a": {
+      "description": "",
+      "roles": [
+        "evt074arg01observer",
+        "evt074arg02observedentity",
+        "evt074arg03place"
+      ],
+      "core_roles": [
+        "evt074arg01observer",
+        "evt074arg02observedentity"
+      ]
+    },
+    "government.spy.spy": {
+      "description": "",
+      "roles": [
+        "evt070arg01spy",
+        "evt070arg02observedentity",
+        "evt070arg03beneficiary",
+        "evt070arg04place"
+      ],
+      "core_roles": [
+        "evt070arg01spy",
+        "evt070arg02observedentity",
+        "evt070arg03beneficiary"
+      ]
+    },
+    "artifactexistence.damagedestroy.damage": {
+      "description": "",
+      "roles": [
+        "evt002arg01damager",
+        "evt002arg02artifact",
+        "evt002arg03instrument",
+        "evt002arg04place"
+      ],
+      "core_roles": [
+        "evt002arg01damager",
+        "evt002arg02artifact"
+      ]
+    },
+    "contact.commitmentpromiseexpressintent.broadcast": {
+      "description": "",
+      "roles": [
+        "evt029arg01communicator",
+        "evt029arg02recipient",
+        "evt029arg03place"
+      ],
+      "core_roles": [
+        "evt029arg01communicator",
+        "evt029arg02recipient"
+      ]
+    },
+    "transaction.transfermoney.purchase": {
+      "description": "",
+      "roles": [
+        "evt138arg01giver",
+        "evt138arg02recipient",
+        "evt138arg03beneficiary",
+        "evt138arg04money",
+        "evt138arg05place"
+      ],
+      "core_roles": [
+        "evt138arg01giver",
+        "evt138arg03beneficiary"
+      ]
+    },
+    "manufacture.artifact.createmanufacture": {
+      "description": "",
+      "roles": [
+        "evt099arg01manufacturer",
+        "evt099arg02artifact",
+        "evt099arg03instrument",
+        "evt099arg04place"
+      ],
+      "core_roles": [
+        "evt099arg01manufacturer",
+        "evt099arg02artifact"
+      ]
+    },
+    "contact.publicstatementinperson.n/a": {
+      "description": "",
+      "roles": [
+        "evt046arg01communicator",
+        "evt046arg02recipient",
+        "evt046arg03place"
+      ],
+      "core_roles": [
+        "evt046arg01communicator",
+        "evt046arg02recipient"
+      ]
+    },
+    "contact.collaborate.n/a": {
+      "description": "",
+      "roles": [
+        "evt021arg01participant",
+        "evt021arg02participant",
+        "evt021arg03place"
+      ],
+      "core_roles": [
+        "evt021arg01participant"
+      ]
+    },
+    "movement.transportperson.disperseseparate": {
+      "description": "",
+      "roles": [
+        "evt114arg01transporter",
+        "evt114arg02passenger",
+        "evt114arg03vehicle",
+        "evt114arg04origin",
+        "evt114arg05destination"
+      ],
+      "core_roles": [
+        "evt114arg01transporter",
+        "evt114arg05destination"
+      ]
+    },
+    "personnel.elect.winelection": {
+      "description": "",
+      "roles": [
+        "evt124arg01voter",
+        "evt124arg02candidate",
+        "evt124arg03place"
+      ],
+      "core_roles": [
+        "evt124arg02candidate"
+      ]
+    },
+    "contact.requestadvise.n/a": {
+      "description": "",
+      "roles": [
+        "evt048arg01communicator",
+        "evt048arg02recipient",
+        "evt048arg03place"
+      ],
+      "core_roles": [
+        "evt048arg01communicator",
+        "evt048arg02recipient"
+      ]
+    },
+    "government.legislate.legislate": {
+      "description": "",
+      "roles": [
+        "evt068arg01governmentbody",
+        "evt068arg02law",
+        "evt068arg03place"
+      ],
+      "core_roles": [
+        "evt068arg01governmentbody",
+        "evt068arg02law"
+      ]
+    },
+    "transaction.transfermoney.embargosanction": {
+      "description": "",
+      "roles": [
+        "evt135arg01preventer",
+        "evt135arg02giver",
+        "evt135arg03recipient",
+        "evt135arg04money",
+        "evt135arg05place"
+      ],
+      "core_roles": [
+        "evt135arg01preventer",
+        "evt135arg02giver"
+      ]
+    },
+    "artifactexistence.damagedestroy.n/a": {
+      "description": "",
+      "roles": [
+        "evt001arg01damagerdestroyer",
+        "evt001arg02artifact",
+        "evt001arg03instrument",
+        "evt001arg04place"
+      ],
+      "core_roles": [
+        "evt001arg01damagerdestroyer",
+        "evt001arg02artifact"
+      ]
+    },
+    "contact.publicstatementinperson.broadcast": {
+      "description": "",
+      "roles": [
+        "evt047arg01communicator",
+        "evt047arg02recipient",
+        "evt047arg03place"
+      ],
+      "core_roles": [
+        "evt047arg01communicator"
+      ]
+    },
+    "justice.investigate.investigatecrime": {
+      "description": "",
+      "roles": [
+        "evt084arg01investigator",
+        "evt084arg02defendant",
+        "evt084arg03crime",
+        "evt084arg04place"
+      ],
+      "core_roles": [
+        "evt084arg01investigator",
+        "evt084arg02defendant",
+        "evt084arg03crime"
+      ]
+    },
+    "disaster.fireexplosion.fireexplosion": {
+      "description": "",
+      "roles": [
+        "evt059arg01fireexplosionobject",
+        "evt059arg02instrument",
+        "evt059arg03place"
+      ],
+      "core_roles": [
+        "evt059arg01fireexplosionobject",
+        "evt059arg03place"
+      ]
+    },
+    "movement.transportartifact.prevententry": {
+      "description": "",
+      "roles": [
+        "evt107arg01preventer",
+        "evt107arg02transporter",
+        "evt107arg03artifact",
+        "evt107arg04origin",
+        "evt107arg05destination"
+      ],
+      "core_roles": [
+        "evt107arg01preventer",
+        "evt107arg02transporter"
+      ]
+    },
+    "movement.transportartifact.receiveimport": {
+      "description": "",
+      "roles": [
+        "evt109arg01transporter",
+        "evt109arg02artifact",
+        "evt109arg03vehicle",
+        "evt109arg04origin",
+        "evt109arg05destination"
+      ],
+      "core_roles": [
+        "evt109arg01transporter",
+        "evt109arg02artifact",
+        "evt109arg05destination"
+      ]
+    },
+    "justice.initiatejudicialprocess.chargeindict": {
+      "description": "",
+      "roles": [
+        "evt081arg01prosecutor",
+        "evt081arg02defendant",
+        "evt081arg03judgecourt",
+        "evt081arg04crime",
+        "evt081arg05place"
+      ],
+      "core_roles": [
+        "evt081arg01prosecutor",
+        "evt081arg02defendant",
+        "evt081arg04crime"
+      ]
+    },
+    "transaction.transferownership.giftgrantprovideaid": {
+      "description": "",
+      "roles": [
+        "evt142arg01giver",
+        "evt142arg02recipient",
+        "evt142arg03beneficiary",
+        "evt142arg04artifact",
+        "evt142arg05place"
+      ],
+      "core_roles": [
+        "evt142arg01giver",
+        "evt142arg02recipient",
+        "evt142arg03beneficiary"
+      ]
+    },
+    "contact.requestadvise.meet": {
+      "description": "",
+      "roles": [
+        "evt051arg01communicator",
+        "evt051arg02recipient",
+        "evt051arg03place"
+      ],
+      "core_roles": [
+        "evt051arg01communicator",
+        "evt051arg02recipient"
+      ]
+    },
+    "conflict.demonstrate.marchprotestpoliticalgathering": {
+      "description": "",
+      "roles": [
+        "evt017arg01demonstrator",
+        "evt017arg02place"
+      ],
+      "core_roles": [
+        "evt017arg01demonstrator",
+        "evt017arg02place"
+      ]
+    },
+    "inspection.sensoryobserve.monitorelection": {
+      "description": "",
+      "roles": [
+        "evt076arg01monitor",
+        "evt076arg02monitoredentity",
+        "evt076arg03place"
+      ],
+      "core_roles": [
+        "evt076arg01monitor",
+        "evt076arg02monitoredentity"
+      ]
+    },
+    "transaction.transferownership.borrowlend": {
+      "description": "",
+      "roles": [
+        "evt140arg01giver",
+        "evt140arg02recipient",
+        "evt140arg03beneficiary",
+        "evt140arg04artifact",
+        "evt140arg05place"
+      ],
+      "core_roles": [
+        "evt140arg01giver",
+        "evt140arg02recipient",
+        "evt140arg03beneficiary"
+      ]
+    },
+    "conflict.attack.stealrobhijack": {
+      "description": "",
+      "roles": [
+        "evt014arg01attacker",
+        "evt014arg02target",
+        "evt014arg03instrument",
+        "evt014arg04place",
+        "evt014arg05artifact"
+      ],
+      "core_roles": [
+        "evt014arg01attacker",
+        "evt014arg02target",
+        "evt014arg04place"
+      ]
+    },
+    "movement.transportperson.prevententry": {
+      "description": "",
+      "roles": [
+        "evt119arg01preventer",
+        "evt119arg02transporter",
+        "evt119arg03passenger",
+        "evt119arg04origin",
+        "evt119arg05destination"
+      ],
+      "core_roles": [
+        "evt119arg01preventer",
+        "evt119arg03passenger"
+      ]
+    },
+    "contact.prevarication.n/a": {
+      "description": "",
+      "roles": [
+        "evt042arg01communicator",
+        "evt042arg02recipient",
+        "evt042arg03place"
+      ],
+      "core_roles": [
+        "evt042arg01communicator",
+        "evt042arg02recipient"
+      ]
+    },
+    "personnel.elect.n/a": {
+      "description": "",
+      "roles": [
+        "evt123arg01voter",
+        "evt123arg02candidate",
+        "evt123arg03place"
+      ],
+      "core_roles": [
+        "evt123arg02candidate"
+      ]
+    },
+    "manufacture.artifact.createintellectualproperty": {
+      "description": "",
+      "roles": [
+        "evt098arg01manufacturer",
+        "evt098arg02artifact",
+        "evt098arg03instrument",
+        "evt098arg04place"
+      ],
+      "core_roles": [
+        "evt098arg01manufacturer",
+        "evt098arg02artifact"
+      ]
+    },
+    "inspection.sensoryobserve.inspectpeopleorganization": {
+      "description": "",
+      "roles": [
+        "evt075arg01inspector",
+        "evt075arg02inspectedentity",
+        "evt075arg03place"
+      ],
+      "core_roles": [
+        "evt075arg01inspector",
+        "evt075arg02inspectedentity",
+        "evt075arg03place"
+      ]
+    },
+    "justice.arrestjaildetain.arrestjaildetain": {
+      "description": "",
+      "roles": [
+        "evt079arg01jailer",
+        "evt079arg02detainee",
+        "evt079arg03crime",
+        "evt079arg04place"
+      ],
+      "core_roles": [
+        "evt079arg01jailer",
+        "evt079arg02detainee"
+      ]
+    },
+    "manufacture.artifact.n/a": {
+      "description": "",
+      "roles": [
+        "evt096arg01manufacturer",
+        "evt096arg02artifact",
+        "evt096arg03instrument",
+        "evt096arg04place"
+      ],
+      "core_roles": [
+        "evt096arg01manufacturer",
+        "evt096arg02artifact"
+      ]
+    },
+    "contact.negotiate.correspondence": {
+      "description": "",
+      "roles": [
+        "evt040arg01participant",
+        "evt040arg02participant",
+        "evt040arg03place"
+      ],
+      "core_roles": [
+        "evt040arg01participant",
+        "evt040arg02participant"
+      ]
+    },
+    "contact.funeralvigil.meet": {
+      "description": "",
+      "roles": [
+        "evt036arg01participant",
+        "evt036arg02participant",
+        "evt036arg03deceased",
+        "evt036arg04place"
+      ],
+      "core_roles": [
+        "evt036arg03deceased"
+      ]
+    },
+    "contact.commandorder.n/a": {
+      "description": "",
+      "roles": [
+        "evt024arg01communicator",
+        "evt024arg02recipient",
+        "evt024arg03place"
+      ],
+      "core_roles": [
+        "evt024arg01communicator",
+        "evt024arg02recipient"
+      ]
+    },
+    "conflict.attack.invade": {
+      "description": "",
+      "roles": [
+        "evt010arg01attacker",
+        "evt010arg02target",
+        "evt010arg03instrument",
+        "evt010arg04place"
+      ],
+      "core_roles": [
+        "evt010arg01attacker",
+        "evt010arg02target",
+        "evt010arg04place"
+      ]
+    },
+    "transaction.transfermoney.borrowlend": {
+      "description": "",
+      "roles": [
+        "evt134arg01giver",
+        "evt134arg02recipient",
+        "evt134arg03beneficiary",
+        "evt134arg04money",
+        "evt134arg05place"
+      ],
+      "core_roles": [
+        "evt134arg01giver",
+        "evt134arg02recipient",
+        "evt134arg03beneficiary"
+      ]
+    },
+    "movement.transportartifact.nonviolentthrowlaunch": {
+      "description": "",
+      "roles": [
+        "evt106arg01transporter",
+        "evt106arg02artifact",
+        "evt106arg03vehicle",
+        "evt106arg04origin",
+        "evt106arg05destination"
+      ],
+      "core_roles": [
+        "evt106arg01transporter",
+        "evt106arg02artifact",
+        "evt106arg05destination"
+      ]
+    },
+    "movement.transportartifact.sendsupplyexport": {
+      "description": "",
+      "roles": [
+        "evt110arg01transporter",
+        "evt110arg02artifact",
+        "evt110arg03vehicle",
+        "evt110arg04origin",
+        "evt110arg05destination"
+      ],
+      "core_roles": [
+        "evt110arg01transporter",
+        "evt110arg02artifact"
+      ]
+    },
+    "movement.transportartifact.smuggleextract": {
+      "description": "",
+      "roles": [
+        "evt111arg01transporter",
+        "evt111arg02artifact",
+        "evt111arg03vehicle",
+        "evt111arg04origin",
+        "evt111arg05destination"
+      ],
+      "core_roles": [
+        "evt111arg01transporter",
+        "evt111arg02artifact"
+      ]
+    },
+    "movement.transportperson.smuggleextract": {
+      "description": "",
+      "roles": [
+        "evt122arg01transporter",
+        "evt122arg02passenger",
+        "evt122arg03vehicle",
+        "evt122arg04origin",
+        "evt122arg05destination"
+      ],
+      "core_roles": [
+        "evt122arg02passenger"
+      ]
+    },
+    "government.formation.n/a": {
+      "description": "",
+      "roles": [
+        "evt064arg01gpe",
+        "evt064arg02founder",
+        "evt064arg03place"
+      ],
+      "core_roles": [
+        "evt064arg01gpe",
+        "evt064arg02founder"
+      ]
+    },
+    "justice.judicialconsequences.extradite": {
+      "description": "",
+      "roles": [
+        "evt088arg01extraditer",
+        "evt088arg02defendant",
+        "evt088arg03crime",
+        "evt088arg04origin",
+        "evt088arg05destination"
+      ],
+      "core_roles": [
+        "evt088arg01extraditer",
+        "evt088arg02defendant",
+        "evt088arg03crime",
+        "evt088arg05destination"
+      ]
+    },
+    "movement.transportperson.grantentryasylum": {
+      "description": "",
+      "roles": [
+        "evt117arg01granter",
+        "evt117arg02transporter",
+        "evt117arg03passenger",
+        "evt117arg04origin",
+        "evt117arg05destination"
+      ],
+      "core_roles": [
+        "evt117arg01granter",
+        "evt117arg02transporter",
+        "evt117arg04origin",
+        "evt117arg05destination"
+      ]
+    },
+    "conflict.attack.setfire": {
+      "description": "",
+      "roles": [
+        "evt012arg01attacker",
+        "evt012arg02target",
+        "evt012arg03instrument",
+        "evt012arg04place"
+      ],
+      "core_roles": [
+        "evt012arg02target",
+        "evt012arg04place"
+      ]
+    },
+    "contact.commitmentpromiseexpressintent.n/a": {
+      "description": "",
+      "roles": [
+        "evt028arg01communicator",
+        "evt028arg02recipient",
+        "evt028arg03place"
+      ],
+      "core_roles": [
+        "evt028arg01communicator",
+        "evt028arg02recipient"
+      ]
+    },
+    "government.vote.violationspreventvote": {
+      "description": "",
+      "roles": [
+        "evt073arg01preventer",
+        "evt073arg02voter",
+        "evt073arg03candidate",
+        "evt073arg04ballot",
+        "evt073arg05place"
+      ],
+      "core_roles": [
+        "evt073arg01preventer"
+      ]
+    },
+    "conflict.attack.biologicalchemicalpoisonattack": {
+      "description": "",
+      "roles": [
+        "evt006arg01attacker",
+        "evt006arg02target",
+        "evt006arg03instrument",
+        "evt006arg04place"
+      ],
+      "core_roles": [
+        "evt006arg01attacker",
+        "evt006arg02target",
+        "evt006arg03instrument"
+      ]
+    },
+    "justice.investigate.n/a": {
+      "description": "",
+      "roles": [
+        "evt083arg01investigator",
+        "evt083arg02defendant",
+        "evt083arg03place"
+      ],
+      "core_roles": [
+        "evt083arg01investigator",
+        "evt083arg02defendant"
+      ]
+    },
+    "movement.transportartifact.disperseseparate": {
+      "description": "",
+      "roles": [
+        "evt102arg01transporter",
+        "evt102arg02artifact",
+        "evt102arg03vehicle",
+        "evt102arg04origin",
+        "evt102arg05destination"
+      ],
+      "core_roles": [
+        "evt102arg01transporter",
+        "evt102arg02artifact",
+        "evt102arg04origin",
+        "evt102arg05destination"
+      ]
+    },
+    "conflict.attack.stabbing": {
+      "description": "",
+      "roles": [
+        "evt013arg01attacker",
+        "evt013arg02target",
+        "evt013arg03instrument",
+        "evt013arg04place"
+      ],
+      "core_roles": [
+        "evt013arg01attacker",
+        "evt013arg02target",
+        "evt013arg04place"
+      ]
+    },
+    "movement.transportartifact.fall": {
+      "description": "",
+      "roles": [
+        "evt103arg01artifact",
+        "evt103arg02origin",
+        "evt103arg03destination"
+      ],
+      "core_roles": [
+        "evt103arg01artifact",
+        "evt103arg03destination"
+      ]
+    },
+    "government.formation.startgpe": {
+      "description": "",
+      "roles": [
+        "evt066arg01gpe",
+        "evt066arg02founder",
+        "evt066arg03place"
+      ],
+      "core_roles": [
+        "evt066arg01gpe",
+        "evt066arg02founder"
+      ]
+    },
+    "contact.funeralvigil.n/a": {
+      "description": "",
+      "roles": [
+        "evt035arg01participant",
+        "evt035arg02participant",
+        "evt035arg03deceased",
+        "evt035arg04place"
+      ],
+      "core_roles": [
+        "evt035arg03deceased",
+        "evt035arg04place"
+      ]
+    },
+    "movement.transportartifact.hide": {
+      "description": "",
+      "roles": [
+        "evt105arg01transporter",
+        "evt105arg02artifact",
+        "evt105arg03hidingplace",
+        "evt105arg04vehicle",
+        "evt105arg05origin"
+      ],
+      "core_roles": [
+        "evt105arg01transporter",
+        "evt105arg02artifact"
+      ]
+    },
+    "contact.commandorder.correspondence": {
+      "description": "",
+      "roles": [
+        "evt026arg01communicator",
+        "evt026arg02recipient",
+        "evt026arg03place"
+      ],
+      "core_roles": [
+        "evt026arg01communicator",
+        "evt026arg02recipient"
+      ]
+    },
+    "conflict.attack.hanging": {
+      "description": "",
+      "roles": [
+        "evt009arg01attacker",
+        "evt009arg02target",
+        "evt009arg03instrument",
+        "evt009arg04place"
+      ],
+      "core_roles": [
+        "evt009arg02target"
+      ]
+    },
+    "government.formation.mergegpe": {
+      "description": "",
+      "roles": [
+        "evt065arg01participant",
+        "evt065arg02participant",
+        "evt065arg03place"
+      ],
+      "core_roles": [
+        "evt065arg01participant",
+        "evt065arg02participant"
+      ]
+    },
+    "government.agreements.rejectnullifyagreementcontractceasefire": {
+      "description": "",
+      "roles": [
+        "evt062arg01rejecternullifier",
+        "evt062arg02otherparticipant",
+        "evt062arg03place"
+      ],
+      "core_roles": [
+        "evt062arg01rejecternullifier",
+        "evt062arg02otherparticipant"
+      ]
+    },
+    "movement.transportperson.hide": {
+      "description": "",
+      "roles": [
+        "evt118arg01transporter",
+        "evt118arg02passenger",
+        "evt118arg03hidingplace",
+        "evt118arg04vehicle",
+        "evt118arg05origin"
+      ],
+      "core_roles": [
+        "evt118arg01transporter",
+        "evt118arg02passenger"
+      ]
+    },
+    "movement.transportperson.bringcarryunload": {
+      "description": "",
+      "roles": [
+        "evt113arg01transporter",
+        "evt113arg02passenger",
+        "evt113arg03vehicle",
+        "evt113arg04origin",
+        "evt113arg05destination"
+      ],
+      "core_roles": [
+        "evt113arg01transporter",
+        "evt113arg03vehicle",
+        "evt113arg05destination"
+      ]
+    },
+    "conflict.demonstrate.n/a": {
+      "description": "",
+      "roles": [
+        "evt016arg01demonstrator",
+        "evt016arg02place"
+      ],
+      "core_roles": [
+        "evt016arg01demonstrator"
+      ]
+    },
+    "contact.collaborate.meet": {
+      "description": "",
+      "roles": [
+        "evt023arg01participant",
+        "evt023arg02participant",
+        "evt023arg03place"
+      ],
+      "core_roles": [
+        "evt023arg01participant",
+        "evt023arg02participant",
+        "evt023arg03place"
+      ]
+    },
+    "movement.transportperson.fall": {
+      "description": "",
+      "roles": [
+        "evt116arg01passenger",
+        "evt116arg02origin",
+        "evt116arg03destination"
+      ],
+      "core_roles": [
+        "evt116arg01passenger"
+      ]
+    },
+    "conflict.attack.strangling": {
+      "description": "",
+      "roles": [
+        "evt015arg01attacker",
+        "evt015arg02target",
+        "evt015arg03instrument",
+        "evt015arg04place"
+      ],
+      "core_roles": [
+        "evt015arg01attacker",
+        "evt015arg02target"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\RAMS_1.0c.json",
+    "docs": 9124,
+    "events_total": 9124,
+    "event_type_count": 139
+  }
+}

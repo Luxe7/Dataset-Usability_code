@@ -1,0 +1,51 @@
+{
+  "experiment_name": "CASIE_p_eval",
+  "seed": 42,
+  "inputs": {
+    "output_dir": "outputs",
+    "datasets_dir": "configs/datasets"
+  },
+  "datasets": [
+    "CASIE_p"
+  ],
+  "repair": {
+    "enabled": true,
+    "levels": [0, 1, 2, 3, 4],
+    "dedup_similarity_threshold": 0.8
+  },
+  "matching": {
+    "eae_mode": "triplet",
+    "event_matcher": "greedy",
+    "full_event_mode": ["strict", "relaxed"]
+  },
+  "slices": {
+    "length_buckets": [256, 512, 1024],
+    "density_buckets": [1, 2, 5],
+    "tail_split": [0.2, 0.6, 1.0]
+  },
+  "stability": {
+    "enabled": true,
+    "analysis_level": 0,
+    "bootstrap_samples": 200
+  },
+  "semantic_eval": {
+    "enabled": true,
+    "use_rule_layer": true,
+    "use_llm_judge": false
+  },
+  "usability_score": {
+    "enabled": true,
+    "score_scale": 100.0,
+    "unusable_threshold": 60.0,
+    "interpolation_points": [[0, 0.0], [1, 0.05], [2, 0.18], [3, 0.45], [4, 0.8]]
+  },
+  "report": {
+    "export_tex": true,
+    "export_fig_csv": true,
+    "export_error_cases": true,
+    "error_cases_top_n": 20
+  },
+  "runtime": {
+    "severe_fp_event_threshold": 3
+  }
+}

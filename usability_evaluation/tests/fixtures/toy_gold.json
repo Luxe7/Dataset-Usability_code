@@ -1,0 +1,31 @@
+[
+  {
+    "doc_id": "doc-1",
+    "text": "Alice attacked Bob yesterday.",
+    "events": [
+      {
+        "event_type": "Attack",
+        "trigger": {"text": "attacked", "char_span": [6, 14]},
+        "arguments": [
+          {"role": "Attacker", "text": "Alice", "char_span": [0, 5]},
+          {"role": "Target", "text": "Bob", "char_span": [15, 18]},
+          {"role": "Time", "text": "yesterday", "char_span": [19, 28]}
+        ]
+      }
+    ]
+  },
+  {
+    "doc_id": "doc-2",
+    "text": "Carol attacked Dave.",
+    "events": [
+      {
+        "event_type": "Attack",
+        "trigger": {"text": "attacked", "char_span": [6, 14]},
+        "arguments": [
+          {"role": "Attacker", "text": "Carol", "char_span": [0, 5]},
+          {"role": "Target", "text": "Dave", "char_span": [15, 19]}
+        ]
+      }
+    ]
+  }
+]

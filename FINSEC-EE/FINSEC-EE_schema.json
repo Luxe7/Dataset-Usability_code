@@ -1,0 +1,129 @@
+{
+  "event_types": [
+    {
+      "event_type": "EarningsRelease",
+      "required_roles": [
+        "Company",
+        "Period"
+      ],
+      "optional_roles": [
+        "Revenue",
+        "EPS",
+        "Net Income"
+      ]
+    },
+    {
+      "event_type": "MAnnouncement",
+      "required_roles": [
+        "Acquirer",
+        "Target",
+        "Deal Value",
+        "Payment Type"
+      ],
+      "optional_roles": []
+    },
+    {
+      "event_type": "MACompletion",
+      "required_roles": [
+        "Acquirer",
+        "Target",
+        "Close Date"
+      ],
+      "optional_roles": [
+        "Final Value"
+      ]
+    },
+    {
+      "event_type": "ExecutiveChange",
+      "required_roles": [
+        "Person",
+        "Role",
+        "Org",
+        "Effective Date"
+      ],
+      "optional_roles": [
+        "Predecessor"
+      ]
+    },
+    {
+      "event_type": "AssetImpairment",
+      "required_roles": [
+        "Company",
+        "Asset",
+        "Charge Amount",
+        "Period"
+      ],
+      "optional_roles": [
+        "Segment"
+      ]
+    },
+    {
+      "event_type": "DividendChange",
+      "required_roles": [
+        "Company",
+        "Change Type",
+        "Amount"
+      ],
+      "optional_roles": [
+        "Record Date",
+        "Pay Date"
+      ]
+    },
+    {
+      "event_type": "Restructuring",
+      "required_roles": [
+        "Company",
+        "Timeline"
+      ],
+      "optional_roles": [
+        "Cost",
+        "Location",
+        "Headcount"
+      ]
+    },
+    {
+      "event_type": "LegalSettlement",
+      "required_roles": [
+        "Amount"
+      ],
+      "optional_roles": [
+        "Plaintiff",
+        "Defendant",
+        "Regulator",
+        "Effective Date"
+      ]
+    },
+    {
+      "event_type": "MADeal",
+      "required_roles": [
+        "Acquirer"
+      ],
+      "optional_roles": [
+        "Target",
+        "Acquired Company",
+        "Acquired Asset",
+        "Target Securities",
+        "Seller",
+        "Transaction Value",
+        "Payment Method",
+        "Offer Price",
+        "Offer Type",
+        "Announcement Date",
+        "Closing Date",
+        "Transaction Type"
+      ]
+    },
+    {
+      "event_type": "CybersecurityIncident",
+      "required_roles": [
+        "Company",
+        "Incident Type",
+        "Impact"
+      ],
+      "optional_roles": [
+        "Discovery Date",
+        "Remediation"
+      ]
+    }
+  ]
+}

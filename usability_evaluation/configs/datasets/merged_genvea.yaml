@@ -1,0 +1,29 @@
+{
+    "dataset_name":  "merged_genvea",
+    "language":  "en",
+    "schema":  {
+                   "source":  "file",
+                   "path":  "schemas/merged_genvea_schema.json",
+                   "format":  "schema_json"
+               },
+    "gold":  {
+                 "source":  "file",
+                 "path":  "data/merged_genvea.json",
+                 "format":  "gold_json"
+             },
+    "predictions":  [
+                        {
+                            "path":  "predictions/merged_genvea/E1_zero_shot_predictions.jsonl",
+                            "format":  "jsonl_embedded",
+                            "model":  "qwen3.5-flash",
+                            "method":  "E1_zero_shot",
+                            "run_id":  "run_1"
+                        }
+                    ],
+    "alias_rules":  {
+                        "number_normalization":  true,
+                        "whitespace_normalization":  true,
+                        "punctuation_normalization":  true,
+                        "casefold":  false
+                    }
+}

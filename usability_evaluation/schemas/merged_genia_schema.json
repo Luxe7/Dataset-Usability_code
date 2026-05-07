@@ -1,0 +1,154 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "Positive_regulation": {
+      "description": "",
+      "roles": [
+        "CSite",
+        "Cause",
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme",
+        "Cause"
+      ]
+    },
+    "Phosphorylation": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Gene_expression": {
+      "description": "",
+      "roles": [
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Binding": {
+      "description": "",
+      "roles": [
+        "Site",
+        "Site2",
+        "Theme",
+        "Theme2"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Localization": {
+      "description": "",
+      "roles": [
+        "Theme",
+        "ToLoc"
+      ],
+      "core_roles": [
+        "Theme",
+        "ToLoc"
+      ]
+    },
+    "Regulation": {
+      "description": "",
+      "roles": [
+        "CSite",
+        "Cause",
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Cause",
+        "Theme"
+      ]
+    },
+    "Negative_regulation": {
+      "description": "",
+      "roles": [
+        "CSite",
+        "Cause",
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme",
+        "Cause"
+      ]
+    },
+    "Transcription": {
+      "description": "",
+      "roles": [
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Protein_catabolism": {
+      "description": "",
+      "roles": [
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Protein_modification": {
+      "description": "",
+      "roles": [
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Ubiquitination": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Acetylation": {
+      "description": "",
+      "roles": [
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Site",
+        "Theme"
+      ]
+    },
+    "Deacetylation": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Site",
+        "Theme"
+      ],
+      "core_roles": [
+        "Site",
+        "Theme"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\merged_genia.json",
+    "docs": 776,
+    "events_total": 6016,
+    "event_type_count": 13
+  }
+}

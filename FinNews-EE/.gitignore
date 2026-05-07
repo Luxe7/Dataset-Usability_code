@@ -1,0 +1,18 @@
+__pycache__/
+*.py[cod]
+.DS_Store
+Thumbs.db
+
+# Local or generated files
+outputs/
+logs/
+tmp/
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# Local environment files
+.env
+.env.*
+*.local

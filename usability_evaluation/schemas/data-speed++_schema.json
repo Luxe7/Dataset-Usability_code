@@ -1,0 +1,123 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "Infect": {
+      "description": "",
+      "roles": [
+        "disease",
+        "infected",
+        "information_source",
+        "place",
+        "time",
+        "value"
+      ],
+      "core_roles": [
+        "disease",
+        "infected"
+      ]
+    },
+    "Control": {
+      "description": "",
+      "roles": [
+        "authority",
+        "disease",
+        "effectiveness",
+        "information_source",
+        "means",
+        "place",
+        "subject",
+        "time"
+      ],
+      "core_roles": [
+        "disease",
+        "means"
+      ]
+    },
+    "Death": {
+      "description": "",
+      "roles": [
+        "dead",
+        "disease",
+        "information_source",
+        "place",
+        "time",
+        "trend",
+        "value"
+      ],
+      "core_roles": [
+        "disease"
+      ]
+    },
+    "Spread": {
+      "description": "",
+      "roles": [
+        "disease",
+        "information_source",
+        "place",
+        "population",
+        "time",
+        "trend",
+        "value"
+      ],
+      "core_roles": [
+        "disease",
+        "place"
+      ]
+    },
+    "Prevent": {
+      "description": "",
+      "roles": [
+        "agent",
+        "disease",
+        "effectiveness",
+        "information_source",
+        "means",
+        "target"
+      ],
+      "core_roles": [
+        "disease",
+        "means"
+      ]
+    },
+    "Symptom": {
+      "description": "",
+      "roles": [
+        "disease",
+        "duration",
+        "information_source",
+        "person",
+        "place",
+        "symptom",
+        "time"
+      ],
+      "core_roles": [
+        "disease",
+        "symptom"
+      ]
+    },
+    "Cure": {
+      "description": "",
+      "roles": [
+        "cured",
+        "disease",
+        "duration",
+        "effectiveness",
+        "facility",
+        "information_source",
+        "means",
+        "place",
+        "time",
+        "value"
+      ],
+      "core_roles": [
+        "disease"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\data-speed++.json",
+    "docs": 5107,
+    "events_total": 4677,
+    "event_type_count": 7
+  }
+}

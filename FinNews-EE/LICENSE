@@ -1,0 +1,34 @@
+FinNews-EE Dataset License
+
+SPDX-License-Identifier: CC-BY-4.0
+
+Copyright (c) 2026 FinNews-EE contributors
+
+The annotations, event schema, curation, formatting, metadata, and dataset
+packaging created by the FinNews-EE contributors are licensed under the Creative
+Commons Attribution 4.0 International Public License (CC BY 4.0).
+
+You may share and adapt those licensed materials for any purpose, including
+commercial purposes, provided that you give appropriate credit, provide a link
+to the license, and indicate if changes were made.
+
+Full license terms:
+
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+Third-party and source-text notice:
+
+FinNews-EE.json includes source document text from financial news documents. This
+license applies only to rights held by the FinNews-EE contributors in the
+annotations, schema, curation, formatting, metadata, and dataset package. It
+does not grant rights that the contributors do not own in any underlying source
+text, article, company filing, press release, trademark, logo, or other
+third-party material. Users are responsible for checking whether their intended
+use of any underlying source material is permitted by applicable law and by the
+original source's terms.
+
+Disclaimer:
+
+The dataset is provided as-is, without warranties or conditions of any kind. It
+is intended for research and model development. It is not financial,
+investment, accounting, legal, or compliance advice.

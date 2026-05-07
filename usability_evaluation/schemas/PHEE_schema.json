@@ -1,0 +1,67 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "Adverse_event": {
+      "description": "",
+      "roles": [
+        "Effect",
+        "Negated",
+        "Severity",
+        "Speculated",
+        "Subject",
+        "Subject.Age",
+        "Subject.Disorder",
+        "Subject.Gender",
+        "Subject.Population",
+        "Subject.Race",
+        "Treatment",
+        "Treatment.Disorder",
+        "Treatment.Dosage",
+        "Treatment.Drug",
+        "Treatment.Duration",
+        "Treatment.Freq",
+        "Treatment.Route",
+        "Treatment.Time_elapsed"
+      ],
+      "core_roles": [
+        "Effect",
+        "Treatment",
+        "Treatment.Drug"
+      ]
+    },
+    "Potential_therapeutic_event": {
+      "description": "",
+      "roles": [
+        "Effect",
+        "Negated",
+        "Severity",
+        "Speculated",
+        "Subject",
+        "Subject.Age",
+        "Subject.Disorder",
+        "Subject.Gender",
+        "Subject.Population",
+        "Subject.Race",
+        "Treatment",
+        "Treatment.Disorder",
+        "Treatment.Dosage",
+        "Treatment.Drug",
+        "Treatment.Duration",
+        "Treatment.Freq",
+        "Treatment.Route",
+        "Treatment.Time_elapsed"
+      ],
+      "core_roles": [
+        "Treatment",
+        "Treatment.Disorder",
+        "Treatment.Drug"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\PHEE.json",
+    "docs": 4644,
+    "events_total": 4644,
+    "event_type_count": 2
+  }
+}

@@ -1,0 +1,596 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "Life.Die.Unspecified": {
+      "description": "",
+      "roles": [
+        "Killer",
+        "Place",
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim"
+      ]
+    },
+    "Contact.Contact.Broadcast": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Instrument",
+        "Place",
+        "Recipient",
+        "Topic"
+      ],
+      "core_roles": [
+        "Communicator"
+      ]
+    },
+    "Life.Injure.Unspecified": {
+      "description": "",
+      "roles": [
+        "BodyPart",
+        "Injurer",
+        "Instrument",
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim"
+      ]
+    },
+    "Conflict.Attack.Unspecified": {
+      "description": "",
+      "roles": [
+        "Attacker",
+        "Instrument",
+        "Place",
+        "Target"
+      ],
+      "core_roles": [
+        "Target",
+        "Attacker"
+      ]
+    },
+    "GenericCrime.GenericCrime.GenericCrime": {
+      "description": "",
+      "roles": [
+        "Perpetrator",
+        "Place",
+        "Victim"
+      ],
+      "core_roles": [
+        "Perpetrator",
+        "Victim"
+      ]
+    },
+    "Contact.ThreatenCoerce.Unspecified": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Recipient"
+      ],
+      "core_roles": [
+        "Recipient"
+      ]
+    },
+    "Personnel.EndPosition.Unspecified": {
+      "description": "",
+      "roles": [
+        "Employee",
+        "PlaceOfEmployment"
+      ],
+      "core_roles": [
+        "Employee"
+      ]
+    },
+    "Control.ImpedeInterfereWith.Unspecified": {
+      "description": "",
+      "roles": [
+        "Impeder",
+        "Place"
+      ],
+      "core_roles": [
+        "Impeder"
+      ]
+    },
+    "Justice.ArrestJailDetain.Unspecified": {
+      "description": "",
+      "roles": [
+        "Detainee",
+        "Jailer",
+        "Place"
+      ],
+      "core_roles": [
+        "Detainee"
+      ]
+    },
+    "Conflict.Demonstrate.DemonstrateWithViolence": {
+      "description": "",
+      "roles": [
+        "Demonstrator",
+        "Regulator"
+      ],
+      "core_roles": [
+        "Demonstrator",
+        "Regulator"
+      ]
+    },
+    "Conflict.Demonstrate.Unspecified": {
+      "description": "",
+      "roles": [
+        "Demonstrator",
+        "Target",
+        "Topic"
+      ],
+      "core_roles": [
+        "Demonstrator",
+        "Target"
+      ]
+    },
+    "Contact.RequestCommand.Broadcast": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Recipient"
+      ],
+      "core_roles": [
+        "Communicator",
+        "Recipient"
+      ]
+    },
+    "Contact.ThreatenCoerce.Broadcast": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Recipient"
+      ],
+      "core_roles": [
+        "Communicator",
+        "Recipient"
+      ]
+    },
+    "Justice.ChargeIndict.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant",
+        "JudgeCourt",
+        "Place",
+        "Prosecutor"
+      ],
+      "core_roles": [
+        "Defendant"
+      ]
+    },
+    "Justice.Sentence.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant",
+        "JudgeCourt",
+        "Place"
+      ],
+      "core_roles": [
+        "Defendant"
+      ]
+    },
+    "Justice.TrialHearing.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant",
+        "JudgeCourt",
+        "Place",
+        "Prosecutor"
+      ],
+      "core_roles": [
+        "Defendant"
+      ]
+    },
+    "Contact.RequestCommand.Unspecified": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Place",
+        "Recipient"
+      ],
+      "core_roles": [
+        "Communicator",
+        "Recipient"
+      ]
+    },
+    "Contact.Contact.Unspecified": {
+      "description": "",
+      "roles": [
+        "Participant",
+        "Place",
+        "Topic"
+      ],
+      "core_roles": [
+        "Participant"
+      ]
+    },
+    "Conflict.Attack.DetonateExplode": {
+      "description": "",
+      "roles": [
+        "Attacker",
+        "ExplosiveDevice",
+        "Instrument",
+        "Place",
+        "Target"
+      ],
+      "core_roles": [
+        "Place",
+        "Target"
+      ]
+    },
+    "Justice.InvestigateCrime.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant",
+        "Investigator",
+        "ObservedEntity",
+        "Observer",
+        "Place"
+      ],
+      "core_roles": [
+        "Investigator"
+      ]
+    },
+    "Movement.Transportation.Unspecified": {
+      "description": "",
+      "roles": [
+        "Destination",
+        "Origin",
+        "PassengerArtifact",
+        "Transporter",
+        "Vehicle"
+      ],
+      "core_roles": [
+        "Destination",
+        "PassengerArtifact"
+      ]
+    },
+    "Movement.Transportation.Evacuation": {
+      "description": "",
+      "roles": [
+        "Destination",
+        "Origin",
+        "PassengerArtifact",
+        "Transporter"
+      ],
+      "core_roles": [
+        "PassengerArtifact",
+        "Origin"
+      ]
+    },
+    "Disaster.DiseaseOutbreak.Unspecified": {
+      "description": "",
+      "roles": [
+        "Disease",
+        "Place",
+        "Victim"
+      ],
+      "core_roles": [
+        "Place"
+      ]
+    },
+    "Contact.Contact.Meet": {
+      "description": "",
+      "roles": [
+        "Participant",
+        "Place",
+        "Topic"
+      ],
+      "core_roles": [
+        "Participant"
+      ]
+    },
+    "Medical.Intervention.Unspecified": {
+      "description": "",
+      "roles": [
+        "Patient",
+        "Place",
+        "Treater"
+      ],
+      "core_roles": [
+        "Patient"
+      ]
+    },
+    "ArtifactExistence.ManufactureAssemble.Unspecified": {
+      "description": "",
+      "roles": [
+        "Artifact",
+        "Components",
+        "ManufacturerAssembler",
+        "Place"
+      ],
+      "core_roles": [
+        "Artifact",
+        "Components"
+      ]
+    },
+    "ArtifactExistence.DamageDestroyDisableDismantle.Damage": {
+      "description": "",
+      "roles": [
+        "Artifact",
+        "Damager",
+        "Instrument",
+        "Place"
+      ],
+      "core_roles": [
+        "Artifact"
+      ]
+    },
+    "ArtifactExistence.DamageDestroyDisableDismantle.Destroy": {
+      "description": "",
+      "roles": [
+        "Artifact",
+        "Destroyer",
+        "Instrument",
+        "Place"
+      ],
+      "core_roles": [
+        "Artifact"
+      ]
+    },
+    "Justice.ReleaseParole.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant",
+        "JudgeCourt"
+      ],
+      "core_roles": [
+        "Defendant"
+      ]
+    },
+    "Justice.Convict.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant",
+        "JudgeCourt"
+      ],
+      "core_roles": [
+        "Defendant"
+      ]
+    },
+    "Transaction.ExchangeBuySell.Unspecified": {
+      "description": "",
+      "roles": [
+        "AcquiredEntity",
+        "Giver",
+        "PaymentBarter",
+        "Recipient"
+      ],
+      "core_roles": [
+        "AcquiredEntity",
+        "Recipient"
+      ]
+    },
+    "Contact.RequestCommand.Meet": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Recipient"
+      ],
+      "core_roles": [
+        "Recipient"
+      ]
+    },
+    "Cognitive.IdentifyCategorize.Unspecified": {
+      "description": "",
+      "roles": [
+        "IdentifiedObject",
+        "IdentifiedRole",
+        "Identifier",
+        "Place"
+      ],
+      "core_roles": [
+        "IdentifiedObject"
+      ]
+    },
+    "Contact.Contact.Correspondence": {
+      "description": "",
+      "roles": [
+        "Participant",
+        "Place",
+        "Topic"
+      ],
+      "core_roles": [
+        "Participant"
+      ]
+    },
+    "Cognitive.Inspection.SensoryObserve": {
+      "description": "",
+      "roles": [
+        "Instrument",
+        "ObservedEntity",
+        "Observer",
+        "Place"
+      ],
+      "core_roles": [
+        "ObservedEntity",
+        "Observer"
+      ]
+    },
+    "Cognitive.Research.Unspecified": {
+      "description": "",
+      "roles": [
+        "Place",
+        "Researcher",
+        "Subject"
+      ],
+      "core_roles": [
+        "Researcher",
+        "Subject"
+      ]
+    },
+    "ArtifactExistence.DamageDestroyDisableDismantle.Dismantle": {
+      "description": "",
+      "roles": [
+        "Artifact",
+        "Components",
+        "Dismantler",
+        "Instrument",
+        "Place"
+      ],
+      "core_roles": [
+        "Artifact"
+      ]
+    },
+    "Personnel.StartPosition.Unspecified": {
+      "description": "",
+      "roles": [
+        "Employee",
+        "Place",
+        "PlaceOfEmployment",
+        "Position"
+      ],
+      "core_roles": [
+        "Employee"
+      ]
+    },
+    "Contact.RequestCommand.Correspondence": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Recipient",
+        "Topic"
+      ],
+      "core_roles": [
+        "Communicator",
+        "Recipient",
+        "Topic"
+      ]
+    },
+    "Movement.Transportation.IllegalTransportation": {
+      "description": "",
+      "roles": [
+        "Destination",
+        "PassengerArtifact",
+        "Transporter",
+        "Vehicle"
+      ],
+      "core_roles": [
+        "Destination",
+        "PassengerArtifact"
+      ]
+    },
+    "ArtifactExistence.DamageDestroyDisableDismantle.DisableDefuse": {
+      "description": "",
+      "roles": [
+        "Artifact",
+        "Disabler",
+        "Instrument"
+      ],
+      "core_roles": [
+        "Artifact"
+      ]
+    },
+    "Disaster.Crash.Unspecified": {
+      "description": "",
+      "roles": [
+        "CrashObject",
+        "Place",
+        "Vehicle"
+      ],
+      "core_roles": [
+        "Place",
+        "Vehicle"
+      ]
+    },
+    "Justice.Acquit.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defendant"
+      ],
+      "core_roles": [
+        "Defendant"
+      ]
+    },
+    "Movement.Transportation.PreventPassage": {
+      "description": "",
+      "roles": [
+        "Destination",
+        "Origin",
+        "PassengerArtifact",
+        "Preventer",
+        "Transporter",
+        "Vehicle"
+      ],
+      "core_roles": [
+        "Destination"
+      ]
+    },
+    "Conflict.Defeat.Unspecified": {
+      "description": "",
+      "roles": [
+        "Defeated",
+        "Place",
+        "Victor"
+      ],
+      "core_roles": [
+        "Defeated",
+        "Victor"
+      ]
+    },
+    "Life.Infect.Unspecified": {
+      "description": "",
+      "roles": [
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim"
+      ]
+    },
+    "ArtifactExistence.DamageDestroyDisableDismantle.Unspecified": {
+      "description": "",
+      "roles": [
+        "Artifact",
+        "DamagerDestroyer",
+        "Instrument",
+        "Place"
+      ],
+      "core_roles": [
+        "Artifact"
+      ]
+    },
+    "Contact.ThreatenCoerce.Correspondence": {
+      "description": "",
+      "roles": [
+        "Communicator",
+        "Recipient"
+      ],
+      "core_roles": [
+        "Communicator",
+        "Recipient"
+      ]
+    },
+    "Cognitive.TeachingTrainingLearning.Unspecified": {
+      "description": "",
+      "roles": [
+        "Learner",
+        "TeacherTrainer"
+      ],
+      "core_roles": [
+        "Learner",
+        "TeacherTrainer"
+      ]
+    },
+    "Transaction.Donation.Unspecified": {
+      "description": "",
+      "roles": [
+        "ArtifactMoney",
+        "Giver",
+        "Recipient"
+      ],
+      "core_roles": [
+        "ArtifactMoney",
+        "Giver",
+        "Recipient"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\merged_wiki.json",
+    "docs": 246,
+    "events_total": 3951,
+    "event_type_count": 50
+  }
+}

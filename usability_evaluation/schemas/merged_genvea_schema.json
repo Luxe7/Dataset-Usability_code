@@ -1,0 +1,1447 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "Building": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Components",
+        "Created_entity",
+        "Place"
+      ],
+      "core_roles": [
+        "Created_entity"
+      ]
+    },
+    "Statement": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Medium",
+        "Message",
+        "Speaker"
+      ],
+      "core_roles": [
+        "Message",
+        "Speaker"
+      ]
+    },
+    "Giving": {
+      "description": "",
+      "roles": [
+        "Offerer",
+        "Recipient",
+        "Theme"
+      ],
+      "core_roles": [
+        "Offerer",
+        "Theme"
+      ]
+    },
+    "Participation": {
+      "description": "",
+      "roles": [
+        "Event",
+        "Participants"
+      ],
+      "core_roles": [
+        "Event",
+        "Participants"
+      ]
+    },
+    "Resolve_problem": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Means",
+        "Problem"
+      ],
+      "core_roles": [
+        "Problem"
+      ]
+    },
+    "Attack": {
+      "description": "",
+      "roles": [
+        "Assailant",
+        "Means",
+        "Victim",
+        "Weapon"
+      ],
+      "core_roles": [
+        "Assailant",
+        "Victim"
+      ]
+    },
+    "Practice": {
+      "description": "",
+      "roles": [
+        "Action",
+        "Agent",
+        "Occasion"
+      ],
+      "core_roles": [
+        "Occasion"
+      ]
+    },
+    "Telling": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Message",
+        "Speaker"
+      ],
+      "core_roles": [
+        "Addressee",
+        "Message",
+        "Speaker"
+      ]
+    },
+    "Removing": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Goal",
+        "Source",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Control": {
+      "description": "",
+      "roles": [
+        "Controlling_variable",
+        "Dependent_variable"
+      ],
+      "core_roles": [
+        "Controlling_variable",
+        "Dependent_variable"
+      ]
+    },
+    "Terrorism": {
+      "description": "",
+      "roles": [
+        "Act",
+        "Instrument",
+        "Terrorist",
+        "Victim"
+      ],
+      "core_roles": [
+        "Terrorist",
+        "Act"
+      ]
+    },
+    "Wearing": {
+      "description": "",
+      "roles": [
+        "Body_location",
+        "Clothing",
+        "Wearer"
+      ],
+      "core_roles": [
+        "Clothing"
+      ]
+    },
+    "Scrutiny": {
+      "description": "",
+      "roles": [
+        "Cognizer",
+        "Ground",
+        "Instrument",
+        "Phenomenon",
+        "Unwanted_entity"
+      ],
+      "core_roles": [
+        "Cognizer",
+        "Ground"
+      ]
+    },
+    "Catastrophe": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Patient",
+        "Place",
+        "Undesirable_event"
+      ],
+      "core_roles": [
+        "Undesirable_event"
+      ]
+    },
+    "Bringing": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Area",
+        "Carrier",
+        "Goal",
+        "Source",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Killing": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Instrument",
+        "Killer",
+        "Means",
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim",
+        "Killer"
+      ]
+    },
+    "Bodily_harm": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Body_part",
+        "Cause",
+        "Instrument",
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim"
+      ]
+    },
+    "Defending": {
+      "description": "",
+      "roles": [
+        "Assailant",
+        "Defender",
+        "Instrument",
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim",
+        "Defender"
+      ]
+    },
+    "Using": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Instrument",
+        "Means",
+        "Purpose"
+      ],
+      "core_roles": [
+        "Instrument"
+      ]
+    },
+    "Manufacturing": {
+      "description": "",
+      "roles": [
+        "Factory",
+        "Instrument",
+        "Producer",
+        "Product",
+        "Resource"
+      ],
+      "core_roles": [
+        "Product"
+      ]
+    },
+    "Hostile_encounter": {
+      "description": "",
+      "roles": [
+        "Instrument",
+        "Issue",
+        "Purpose",
+        "Side_1",
+        "Side_2",
+        "Sides"
+      ],
+      "core_roles": [
+        "Side_1",
+        "Side_2"
+      ]
+    },
+    "Cause_change_of_position_on_a_scale": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Attribute",
+        "Cause",
+        "Difference",
+        "Item",
+        "Value_1",
+        "Value_2"
+      ],
+      "core_roles": [
+        "Item"
+      ]
+    },
+    "Getting": {
+      "description": "",
+      "roles": [
+        "Means",
+        "Recipient",
+        "Source",
+        "Theme"
+      ],
+      "core_roles": [
+        "Recipient",
+        "Theme"
+      ]
+    },
+    "Know": {
+      "description": "",
+      "roles": [
+        "Cognizer",
+        "Evidence",
+        "Instrument",
+        "Means",
+        "Phenomenon",
+        "Topic"
+      ],
+      "core_roles": [
+        "Cognizer",
+        "Phenomenon"
+      ]
+    },
+    "Creating": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Created_entity",
+        "Creator"
+      ],
+      "core_roles": [
+        "Created_entity"
+      ]
+    },
+    "Sending": {
+      "description": "",
+      "roles": [
+        "Goal",
+        "Means",
+        "Recipient",
+        "Sender",
+        "Source",
+        "Theme",
+        "Transferors",
+        "Vehicle"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Causation": {
+      "description": "",
+      "roles": [
+        "Actor",
+        "Affected",
+        "Cause",
+        "Effect",
+        "Means"
+      ],
+      "core_roles": [
+        "Cause",
+        "Effect"
+      ]
+    },
+    "Change_of_leadership": {
+      "description": "",
+      "roles": [
+        "Body",
+        "New_leader",
+        "Old_leader",
+        "Old_order",
+        "Role",
+        "Selector"
+      ],
+      "core_roles": [
+        "Selector",
+        "Old_leader"
+      ]
+    },
+    "Judgment_communication": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Communicator",
+        "Evaluee",
+        "Medium",
+        "Reason",
+        "Topic"
+      ],
+      "core_roles": [
+        "Evaluee"
+      ]
+    },
+    "Cost": {
+      "description": "",
+      "roles": [
+        "Asset",
+        "Goods",
+        "Intended_event",
+        "Payer",
+        "Rate"
+      ],
+      "core_roles": [
+        "Goods",
+        "Intended_event"
+      ]
+    },
+    "Action": {
+      "description": "",
+      "roles": [
+        "Act",
+        "Agent",
+        "Domain",
+        "Manner"
+      ],
+      "core_roles": [
+        "Act",
+        "Agent"
+      ]
+    },
+    "Placing": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Location",
+        "Theme"
+      ],
+      "core_roles": [
+        "Location",
+        "Theme"
+      ]
+    },
+    "Assistance": {
+      "description": "",
+      "roles": [
+        "Benefited_party",
+        "Focal_entity",
+        "Goal",
+        "Helper",
+        "Means"
+      ],
+      "core_roles": [
+        "Helper"
+      ]
+    },
+    "Communication": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Interlocutors",
+        "Message",
+        "Speaker",
+        "Topic",
+        "Trigger"
+      ],
+      "core_roles": [
+        "Speaker",
+        "Topic"
+      ]
+    },
+    "Social_event": {
+      "description": "",
+      "roles": [
+        "Attendees",
+        "Beneficiary",
+        "Host",
+        "Occasion",
+        "Social_event"
+      ],
+      "core_roles": [
+        "Social_event"
+      ]
+    },
+    "Process_start": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Event",
+        "Initial_subevent",
+        "Time"
+      ],
+      "core_roles": [
+        "Event"
+      ]
+    },
+    "Presence": {
+      "description": "",
+      "roles": [
+        "Circumstances",
+        "Duration",
+        "Entity",
+        "Inherent_purpose",
+        "Place",
+        "Time"
+      ],
+      "core_roles": [
+        "Entity"
+      ]
+    },
+    "Arriving": {
+      "description": "",
+      "roles": [
+        "Goal",
+        "Means",
+        "Path",
+        "Place",
+        "Purpose",
+        "Source",
+        "Theme"
+      ],
+      "core_roles": [
+        "Goal",
+        "Theme"
+      ]
+    },
+    "Rite": {
+      "description": "",
+      "roles": [
+        "Member",
+        "Object",
+        "Type"
+      ],
+      "core_roles": [
+        "Member",
+        "Type"
+      ]
+    },
+    "Conquering": {
+      "description": "",
+      "roles": [
+        "Conqueror",
+        "Means",
+        "Theme"
+      ],
+      "core_roles": [
+        "Conqueror",
+        "Theme"
+      ]
+    },
+    "Preventing_or_letting": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Event",
+        "Means",
+        "Potential_hindrance"
+      ],
+      "core_roles": [
+        "Event"
+      ]
+    },
+    "Process_end": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Final_subevent",
+        "Process",
+        "State",
+        "Time"
+      ],
+      "core_roles": [
+        "Process"
+      ]
+    },
+    "Achieve": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Goal",
+        "Means"
+      ],
+      "core_roles": [
+        "Agent",
+        "Goal"
+      ]
+    },
+    "Request": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Medium",
+        "Message",
+        "Speaker"
+      ],
+      "core_roles": [
+        "Message",
+        "Speaker"
+      ]
+    },
+    "Commerce_sell": {
+      "description": "",
+      "roles": [
+        "Buyer",
+        "Goods",
+        "Money",
+        "Seller"
+      ],
+      "core_roles": [
+        "Goods",
+        "Seller"
+      ]
+    },
+    "Destroying": {
+      "description": "",
+      "roles": [
+        "Cause",
+        "Destroyer",
+        "Means",
+        "Patient"
+      ],
+      "core_roles": [
+        "Patient"
+      ]
+    },
+    "Traveling": {
+      "description": "",
+      "roles": [
+        "Area",
+        "Distance",
+        "Entity",
+        "Goal",
+        "Means",
+        "Path",
+        "Purpose",
+        "Traveler"
+      ],
+      "core_roles": [
+        "Traveler"
+      ]
+    },
+    "Check": {
+      "description": "",
+      "roles": [
+        "Inspector",
+        "Means",
+        "Unconfirmed_content"
+      ],
+      "core_roles": [
+        "Unconfirmed_content"
+      ]
+    },
+    "Motion_directional": {
+      "description": "",
+      "roles": [
+        "Area",
+        "Direction",
+        "Goal",
+        "Path",
+        "Source",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Change": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Attribute",
+        "Cause",
+        "Entity",
+        "Final_category",
+        "Final_value",
+        "Initial_category"
+      ],
+      "core_roles": [
+        "Entity"
+      ]
+    },
+    "Recovering": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Entity",
+        "Means"
+      ],
+      "core_roles": [
+        "Entity"
+      ]
+    },
+    "Hold": {
+      "description": "",
+      "roles": [
+        "Entity",
+        "Manipulator"
+      ],
+      "core_roles": [
+        "Entity",
+        "Manipulator"
+      ]
+    },
+    "Response": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Responding_entity",
+        "Response",
+        "Trigger"
+      ],
+      "core_roles": [
+        "Trigger"
+      ]
+    },
+    "Cause_to_make_progress": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Project"
+      ],
+      "core_roles": [
+        "Agent",
+        "Project"
+      ]
+    },
+    "Education_teaching": {
+      "description": "",
+      "roles": [
+        "Course",
+        "Fact",
+        "Role",
+        "Skill",
+        "Student",
+        "Subject",
+        "Teacher"
+      ],
+      "core_roles": [
+        "Student",
+        "Teacher"
+      ]
+    },
+    "Coming_to_believe": {
+      "description": "",
+      "roles": [
+        "Cognizer",
+        "Content",
+        "Means"
+      ],
+      "core_roles": [
+        "Cognizer",
+        "Content"
+      ]
+    },
+    "Convincing": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Content",
+        "Speaker",
+        "Topic"
+      ],
+      "core_roles": [
+        "Speaker"
+      ]
+    },
+    "Protest": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Arguer",
+        "Content"
+      ],
+      "core_roles": [
+        "Arguer",
+        "Content"
+      ]
+    },
+    "Reveal_secret": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Information",
+        "Speaker",
+        "Topic"
+      ],
+      "core_roles": [
+        "Information",
+        "Speaker"
+      ]
+    },
+    "Emergency": {
+      "description": "",
+      "roles": [
+        "Place",
+        "Undesirable_event"
+      ],
+      "core_roles": [
+        "Place",
+        "Undesirable_event"
+      ]
+    },
+    "Deciding": {
+      "description": "",
+      "roles": [
+        "Cognizer",
+        "Decision"
+      ],
+      "core_roles": [
+        "Cognizer",
+        "Decision"
+      ]
+    },
+    "Collaboration": {
+      "description": "",
+      "roles": [
+        "Partners",
+        "Undertaking"
+      ],
+      "core_roles": [
+        "Partners"
+      ]
+    },
+    "Bearing_arms": {
+      "description": "",
+      "roles": [
+        "Protagonist",
+        "Weapon"
+      ],
+      "core_roles": [
+        "Protagonist"
+      ]
+    },
+    "Commerce_buy": {
+      "description": "",
+      "roles": [
+        "Buyer",
+        "Goods",
+        "Seller"
+      ],
+      "core_roles": [
+        "Buyer",
+        "Goods"
+      ]
+    },
+    "Theft": {
+      "description": "",
+      "roles": [
+        "Goods",
+        "Instrument",
+        "Means",
+        "Perpetrator",
+        "Source",
+        "Victim"
+      ],
+      "core_roles": [
+        "Goods"
+      ]
+    },
+    "Ratification": {
+      "description": "",
+      "roles": [
+        "Proposal",
+        "Ratifier"
+      ],
+      "core_roles": [
+        "Proposal",
+        "Ratifier"
+      ]
+    },
+    "Research": {
+      "description": "",
+      "roles": [
+        "Field",
+        "Researcher",
+        "Topic"
+      ],
+      "core_roles": [
+        "Topic"
+      ]
+    },
+    "Sign_agreement": {
+      "description": "",
+      "roles": [
+        "Agreement",
+        "Signatory"
+      ],
+      "core_roles": [
+        "Agreement",
+        "Signatory"
+      ]
+    },
+    "Supply": {
+      "description": "",
+      "roles": [
+        "Imposed_purpose",
+        "Recipient",
+        "Supplier",
+        "Theme"
+      ],
+      "core_roles": [
+        "Supplier",
+        "Theme"
+      ]
+    },
+    "Receiving": {
+      "description": "",
+      "roles": [
+        "Donor",
+        "Recipient",
+        "Theme"
+      ],
+      "core_roles": [
+        "Recipient",
+        "Theme"
+      ]
+    },
+    "Labeling": {
+      "description": "",
+      "roles": [
+        "Entity",
+        "Label",
+        "Speaker"
+      ],
+      "core_roles": [
+        "Entity",
+        "Label",
+        "Speaker"
+      ]
+    },
+    "Quarreling": {
+      "description": "",
+      "roles": [
+        "Arguer2",
+        "Arguers",
+        "Issue"
+      ],
+      "core_roles": [
+        "Issue"
+      ]
+    },
+    "Employment": {
+      "description": "",
+      "roles": [
+        "Employee",
+        "Employer",
+        "Field",
+        "Place_of_employment",
+        "Position",
+        "Task",
+        "Type"
+      ],
+      "core_roles": [
+        "Employee",
+        "Place_of_employment"
+      ]
+    },
+    "Commitment": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Message",
+        "Speaker"
+      ],
+      "core_roles": [
+        "Message",
+        "Speaker"
+      ]
+    },
+    "Commerce_pay": {
+      "description": "",
+      "roles": [
+        "Buyer",
+        "Goods",
+        "Money",
+        "Seller"
+      ],
+      "core_roles": [
+        "Buyer"
+      ]
+    },
+    "Exchange": {
+      "description": "",
+      "roles": [
+        "Exchanger_1",
+        "Exchanger_2",
+        "Exchangers",
+        "Theme_1",
+        "Theme_2",
+        "Themes"
+      ],
+      "core_roles": [
+        "Themes",
+        "Exchanger_1"
+      ]
+    },
+    "Adducing": {
+      "description": "",
+      "roles": [
+        "Medium",
+        "Role",
+        "Speaker",
+        "Specified_entity"
+      ],
+      "core_roles": [
+        "Speaker",
+        "Specified_entity"
+      ]
+    },
+    "Competition": {
+      "description": "",
+      "roles": [
+        "Competition",
+        "Participants",
+        "Venue"
+      ],
+      "core_roles": [
+        "Competition",
+        "Participants"
+      ]
+    },
+    "Cure": {
+      "description": "",
+      "roles": [
+        "Affliction",
+        "Medication",
+        "Patient",
+        "Treatment"
+      ],
+      "core_roles": [
+        "Affliction"
+      ]
+    },
+    "Agree_or_refuse_to_act": {
+      "description": "",
+      "roles": [
+        "Proposed_action",
+        "Speaker"
+      ],
+      "core_roles": [
+        "Proposed_action",
+        "Speaker"
+      ]
+    },
+    "Arrest": {
+      "description": "",
+      "roles": [
+        "Authorities",
+        "Charges",
+        "Offense",
+        "Suspect"
+      ],
+      "core_roles": [
+        "Suspect"
+      ]
+    },
+    "Motion": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Area",
+        "Cause",
+        "Distance",
+        "Goal",
+        "Means",
+        "Path",
+        "Source",
+        "Speed",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    },
+    "Perception_active": {
+      "description": "",
+      "roles": [
+        "Direction",
+        "Perceiver_agentive",
+        "Phenomenon"
+      ],
+      "core_roles": [
+        "Perceiver_agentive",
+        "Phenomenon"
+      ]
+    },
+    "Influence": {
+      "description": "",
+      "roles": [
+        "Action",
+        "Agent",
+        "Behavior",
+        "Cognizer",
+        "Product",
+        "Situation"
+      ],
+      "core_roles": [
+        "Cognizer"
+      ]
+    },
+    "Connect": {
+      "description": "",
+      "roles": [
+        "Figures",
+        "Ground"
+      ],
+      "core_roles": [
+        "Figures",
+        "Ground"
+      ]
+    },
+    "Create_artwork": {
+      "description": "",
+      "roles": [
+        "Activity",
+        "Culture"
+      ],
+      "core_roles": [
+        "Activity"
+      ]
+    },
+    "Becoming": {
+      "description": "",
+      "roles": [
+        "Entity",
+        "Final_category",
+        "Final_quality"
+      ],
+      "core_roles": [
+        "Entity",
+        "Final_category"
+      ]
+    },
+    "Writing": {
+      "description": "",
+      "roles": [
+        "Addressee",
+        "Author",
+        "Instrument",
+        "Text"
+      ],
+      "core_roles": [
+        "Author",
+        "Text"
+      ]
+    },
+    "Earnings_and_losses": {
+      "description": "",
+      "roles": [
+        "Earner",
+        "Earnings",
+        "Goods"
+      ],
+      "core_roles": [
+        "Earnings"
+      ]
+    },
+    "Supporting": {
+      "description": "",
+      "roles": [
+        "Supported",
+        "Supporter"
+      ],
+      "core_roles": [
+        "Supporter"
+      ]
+    },
+    "Legality": {
+      "description": "",
+      "roles": [
+        "Action",
+        "Object"
+      ],
+      "core_roles": [
+        "Action"
+      ]
+    },
+    "Revenge": {
+      "description": "",
+      "roles": [
+        "Avenger",
+        "Injured_party",
+        "Injury",
+        "Offender",
+        "Punishment"
+      ],
+      "core_roles": [
+        "Avenger",
+        "Punishment"
+      ]
+    },
+    "Hindering": {
+      "description": "",
+      "roles": [
+        "Action",
+        "Hindrance",
+        "Protagonist"
+      ],
+      "core_roles": [
+        "Hindrance"
+      ]
+    },
+    "Committing_crime": {
+      "description": "",
+      "roles": [
+        "Crime",
+        "Instrument",
+        "Perpetrator"
+      ],
+      "core_roles": [
+        "Crime"
+      ]
+    },
+    "Filling": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Goal",
+        "Theme"
+      ],
+      "core_roles": [
+        "Goal",
+        "Theme"
+      ]
+    },
+    "GetReady": {
+      "description": "",
+      "roles": [
+        "Activity",
+        "Protagonist"
+      ],
+      "core_roles": [
+        "Activity",
+        "Protagonist"
+      ]
+    },
+    "Coming_to_be": {
+      "description": "",
+      "roles": [
+        "Components",
+        "Entity",
+        "Place",
+        "Time"
+      ],
+      "core_roles": [
+        "Entity"
+      ]
+    },
+    "Choosing": {
+      "description": "",
+      "roles": [
+        "Chosen",
+        "Cognizer",
+        "Possibilities"
+      ],
+      "core_roles": [
+        "Chosen"
+      ]
+    },
+    "Testing": {
+      "description": "",
+      "roles": [
+        "Circumstances",
+        "Means",
+        "Product",
+        "Result",
+        "Tested_property",
+        "Tester"
+      ],
+      "core_roles": [
+        "Product"
+      ]
+    },
+    "Ingestion": {
+      "description": "",
+      "roles": [
+        "Ingestibles",
+        "Ingestor"
+      ],
+      "core_roles": [
+        "Ingestibles"
+      ]
+    },
+    "Containing": {
+      "description": "",
+      "roles": [
+        "Container",
+        "Contents"
+      ],
+      "core_roles": [
+        "Container",
+        "Contents"
+      ]
+    },
+    "Confronting_problem": {
+      "description": "",
+      "roles": [
+        "Activity",
+        "Experiencer"
+      ],
+      "core_roles": [
+        "Activity"
+      ]
+    },
+    "Come_together": {
+      "description": "",
+      "roles": [
+        "Configuration",
+        "Individuals",
+        "Place"
+      ],
+      "core_roles": [
+        "Individuals"
+      ]
+    },
+    "Death": {
+      "description": "",
+      "roles": [
+        "Deceased"
+      ],
+      "core_roles": [
+        "Deceased"
+      ]
+    },
+    "Damaging": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Patient"
+      ],
+      "core_roles": [
+        "Patient"
+      ]
+    },
+    "Dispersal": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Goal_area",
+        "Individuals"
+      ],
+      "core_roles": [
+        "Individuals"
+      ]
+    },
+    "Self_motion": {
+      "description": "",
+      "roles": [
+        "Direction",
+        "Distance",
+        "Goal",
+        "Path",
+        "Self_mover",
+        "Source"
+      ],
+      "core_roles": [
+        "Self_mover"
+      ]
+    },
+    "Criminal_investigation": {
+      "description": "",
+      "roles": [
+        "Incident",
+        "Investigator",
+        "Suspect"
+      ],
+      "core_roles": [
+        "Investigator",
+        "Incident"
+      ]
+    },
+    "Departing": {
+      "description": "",
+      "roles": [
+        "Goal",
+        "Path",
+        "Source",
+        "Traveller"
+      ],
+      "core_roles": [
+        "Source",
+        "Traveller"
+      ]
+    },
+    "Expansion": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Dimension",
+        "Initial_size",
+        "Item",
+        "Result_size"
+      ],
+      "core_roles": [
+        "Item"
+      ]
+    },
+    "Cause_to_amalgamate": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Part_1",
+        "Part_2",
+        "Parts",
+        "Whole"
+      ],
+      "core_roles": [
+        "Agent"
+      ]
+    },
+    "Emptying": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Cause",
+        "Source",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme",
+        "Source"
+      ]
+    },
+    "Becoming_a_member": {
+      "description": "",
+      "roles": [
+        "Group",
+        "New_member"
+      ],
+      "core_roles": [
+        "Group",
+        "New_member"
+      ]
+    },
+    "Openness": {
+      "description": "",
+      "roles": [
+        "Barrier",
+        "Theme",
+        "Useful_location"
+      ],
+      "core_roles": [
+        "Useful_location"
+      ]
+    },
+    "Arranging": {
+      "description": "",
+      "roles": [
+        "Agent",
+        "Configuration",
+        "Location",
+        "Theme"
+      ],
+      "core_roles": [
+        "Theme"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\merged_genvea.json",
+    "docs": 3684,
+    "events_total": 7505,
+    "event_type_count": 115
+  }
+}

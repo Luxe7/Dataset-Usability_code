@@ -1,0 +1,104 @@
+{
+  "name": "News-14 Event Extraction Schema",
+  "event_types": {
+    "Databreach": {
+      "description": "",
+      "roles": [
+        "Attack-Pattern",
+        "Attacker",
+        "Compromised-Data",
+        "Damage-Amount",
+        "Number-of-Data",
+        "Number-of-Victim",
+        "Place",
+        "Purpose",
+        "Time",
+        "Tool",
+        "Victim"
+      ],
+      "core_roles": [
+        "Compromised-Data",
+        "Victim"
+      ]
+    },
+    "Phishing": {
+      "description": "",
+      "roles": [
+        "Attack-Pattern",
+        "Attacker",
+        "Damage-Amount",
+        "Place",
+        "Purpose",
+        "Time",
+        "Tool",
+        "Trusted-Entity",
+        "Victim"
+      ],
+      "core_roles": [
+        "Trusted-Entity",
+        "Victim"
+      ]
+    },
+    "PatchVulnerability": {
+      "description": "",
+      "roles": [
+        "CVE",
+        "Issues-Addressed",
+        "Patch",
+        "Patch-Number",
+        "Releaser",
+        "Supported_Platform",
+        "Time",
+        "Vulnerability",
+        "Vulnerable_System",
+        "Vulnerable_System_Version"
+      ],
+      "core_roles": [
+        "Vulnerability",
+        "Releaser"
+      ]
+    },
+    "Ransom": {
+      "description": "",
+      "roles": [
+        "Attack-Pattern",
+        "Attacker",
+        "Damage-Amount",
+        "Payment-Method",
+        "Place",
+        "Price",
+        "Time",
+        "Tool",
+        "Victim"
+      ],
+      "core_roles": [
+        "Victim"
+      ]
+    },
+    "DiscoverVulnerability": {
+      "description": "",
+      "roles": [
+        "CVE",
+        "Capabilities",
+        "Discoverer",
+        "Supported_Platform",
+        "Time",
+        "Vulnerability",
+        "Vulnerable_System",
+        "Vulnerable_System_Owner",
+        "Vulnerable_System_Version"
+      ],
+      "core_roles": [
+        "Discoverer",
+        "Vulnerability",
+        "Vulnerable_System"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\CASIE_p.json",
+    "docs": 1000,
+    "events_total": 8485,
+    "event_type_count": 5
+  }
+}

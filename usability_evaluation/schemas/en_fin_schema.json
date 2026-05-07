@@ -1,0 +1,164 @@
+{
+  "name": "EN-FIN Event Extraction Schema",
+  "event_types": {
+    "EarningsRelease": {
+      "description": "",
+      "roles": [
+        "Company",
+        "Period",
+        "Revenue",
+        "EPS",
+        "Net Income"
+      ],
+      "core_roles": [
+        "Company",
+        "Period"
+      ]
+    },
+    "MAnnouncement": {
+      "description": "",
+      "roles": [
+        "Acquirer",
+        "Target",
+        "Deal Value",
+        "Payment Type"
+      ],
+      "core_roles": [
+        "Acquirer",
+        "Target",
+        "Deal Value",
+        "Payment Type"
+      ]
+    },
+    "MACompletion": {
+      "description": "",
+      "roles": [
+        "Acquirer",
+        "Target",
+        "Close Date",
+        "Final Value"
+      ],
+      "core_roles": [
+        "Acquirer",
+        "Target",
+        "Close Date"
+      ]
+    },
+    "ExecutiveChange": {
+      "description": "",
+      "roles": [
+        "Person",
+        "Role",
+        "Org",
+        "Effective Date",
+        "Predecessor"
+      ],
+      "core_roles": [
+        "Person",
+        "Role",
+        "Org",
+        "Effective Date"
+      ]
+    },
+    "AssetImpairment": {
+      "description": "",
+      "roles": [
+        "Company",
+        "Asset",
+        "Charge Amount",
+        "Period",
+        "Segment"
+      ],
+      "core_roles": [
+        "Company",
+        "Asset",
+        "Charge Amount",
+        "Period"
+      ]
+    },
+    "DividendChange": {
+      "description": "",
+      "roles": [
+        "Company",
+        "Change Type",
+        "Amount",
+        "Record Date",
+        "Pay Date"
+      ],
+      "core_roles": [
+        "Company",
+        "Change Type",
+        "Amount"
+      ]
+    },
+    "Restructuring": {
+      "description": "",
+      "roles": [
+        "Company",
+        "Timeline",
+        "Cost",
+        "Location",
+        "Headcount"
+      ],
+      "core_roles": [
+        "Company",
+        "Timeline"
+      ]
+    },
+    "LegalSettlement": {
+      "description": "",
+      "roles": [
+        "Amount",
+        "Plaintiff",
+        "Defendant",
+        "Regulator",
+        "Effective Date"
+      ],
+      "core_roles": [
+        "Amount"
+      ]
+    },
+    "MADeal": {
+      "description": "",
+      "roles": [
+        "Acquirer",
+        "Target",
+        "Acquired Company",
+        "Acquired Asset",
+        "Target Securities",
+        "Seller",
+        "Transaction Value",
+        "Payment Method",
+        "Offer Price",
+        "Offer Type",
+        "Announcement Date",
+        "Closing Date",
+        "Transaction Type"
+      ],
+      "core_roles": [
+        "Acquirer"
+      ]
+    },
+    "CybersecurityIncident": {
+      "description": "",
+      "roles": [
+        "Company",
+        "Incident Type",
+        "Impact",
+        "Discovery Date",
+        "Remediation"
+      ],
+      "core_roles": [
+        "Company",
+        "Incident Type",
+        "Impact"
+      ]
+    }
+  },
+  "stats": {
+    "source_file": "dataset\\en_fin.json",
+    "docs": 3077,
+    "events_total": 5081,
+    "event_type_count": 10
+  }
+}

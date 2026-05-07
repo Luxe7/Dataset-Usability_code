@@ -1,0 +1,39 @@
+# Python and local environment files
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+
+# Local secrets and machine-specific overrides
+.env
+.env.*
+*.local
+
+# Generated outputs and model artifacts
+outputs/
+outputs_goldid/
+predictions/
+dataset_inference/
+results_*/
+logs/
+tmp/
+
+# Packed backups and archives
+*.zip
+*.tar
+*.tar.gz
+*.7z
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+

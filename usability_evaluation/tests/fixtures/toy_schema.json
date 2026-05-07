@@ -1,0 +1,10 @@
+{
+  "dataset_name": "toy",
+  "language": "en",
+  "event_types": {
+    "Attack": {
+      "roles": ["Attacker", "Target", "Time"],
+      "core_roles": ["Attacker", "Target"]
+    }
+  }
+}
